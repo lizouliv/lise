@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exos-td-3-les-clauses-specifiques-du-contrat-de-travail/","ctime":"2026-11-07T23:41:06.144+01:00","mtime":"2026-11-16T16:06:52.701+01:00","dg-note-properties":{"date created":"2026-11-07, 23 41","date modified":"2026-11-16, 16 07","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/TD]]","part":"[[References/3]]"}}
+{"dg-publish":true,"permalink":"/exos-td-3-les-clauses-specifiques-du-contrat-de-travail/","ctime":"2026-11-07T23:41:06.144+01:00","mtime":"2026-11-30T18:28:18.008+01:00","dg-note-properties":{"date created":"2026-11-07, 23 41","date modified":"2026-11-30, 18 40","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/TD]]","part":"[[References/3]]"}}
 ---
 
 
@@ -7,315 +7,184 @@
 
 <iframe src="/img/user/Attachments/Fiche%203%202022%20corrig%C3%A9e%20NH-CR%201.pdf" width="100%" height="900px" title="Fiche 3 2022 corrigée NH-CR 1.pdf" style="border:1px solid #ccc;"></iframe>
 
----
+## Rappels des principaux enseignements
 
-# Partie I : Analyse d'arrêts
+- **Période d'essai :** sert à évaluer les compétences professionnelles ([[Art. L. 1221-20 C. trav.\|Art. L. 1221-20 C. trav.]]) ; ne se présume pas et son renouvellement exige une stipulation contractuelle + accord de branche étendu + accord **exprès et non équivoque** du salarié avant terme ([[Art. L. 1221-21 C. trav.\|Art. L. 1221-21 C. trav.]], [[Art. L. 1221-23 C. trav.\|Art. L. 1221-23 C. trav.]], [[Cass. soc., 8 juillet 2015\|Cass. soc., 8 juillet 2015]]). Sa rupture pour motif économique ou discriminatoire est illicite ([[Cass. soc., 15 décembre 2010\|Cass. soc., 15 décembre 2010]], [[Art. L. 1132-1 C. trav.\|Art. L. 1132-1 C. trav.]]).
+- **Clause de non-concurrence :** nulle si l'une des conditions cumulatives manque — dont la **contrepartie financière** sérieuse ([[Cass. soc., 10 juillet 2002\|Cass. soc., 10 juillet 2002]]) et le respect du minimum conventionnel ([[Art. L. 2254-1 C. trav.\|Art. L. 2254-1 C. trav.]]). Pendant le contrat (y compris l'essai), l'obligation légale de loyauté ([[Art. L. 1222-1 C. trav.\|Art. L. 1222-1 C. trav.]]) suffit sans clause ni indemnité.
+- **Clause de mobilité :** requiert un secteur géographique précis sans faculté d'extension unilatérale ([[Cass. soc., 14 octobre 2008\|Cass. soc., 14 octobre 2008]]), au sein de la **même personne morale** employeur ([[Cass. soc., 23 septembre 2009\|Cass. soc., 23 septembre 2009]]), et une mise en œuvre de bonne foi et proportionnée à la vie personnelle et familiale ([[Art. L. 1222-1 C. trav.\|Art. L. 1222-1 C. trav.]], [[Art. L. 1121-1 C. trav.\|Art. L. 1121-1 C. trav.]], [[Art. 8 Conv. EDH\|Art. 8 Conv. EDH]]).
 
-### Exercice 1 : Cass. soc., 15 décembre 2010
-- **Catégorie :** Analyse d'arrêt – Période d'essai (finalité légale et abus de droit)
-
-> [!abstract] Énoncé synthétique
-> Mme X a été engagée en qualité de serveuse par la société Hôtel Le Galaxie sous [[CDD\|CDD]] saisonnier du 1er janvier 2007 au 31 mars 2007, assorti d'une période d'essai de 10 jours. L'employeur rompt la période d'essai le 8 janvier 2007 en raison du manque de neige l'obligeant à fermer l'établissement. La salariée saisit le [[Conseil de Prud'hommes\|Conseil de Prud'hommes]] pour contester la rupture et solliciter des indemnités. La cour d'appel de Grenoble la déboute au motif que la période d'essai convenue était de 10 jours, qu'elle a été exécutée jusqu'au 8 janvier et qu'aucune prestation n'a été fournie postérieurement. La salariée se pourvoit en cassation.
-> 
-> **Question de droit posée :** L'employeur peut-il rompre unilatéralement la période d'essai pour un motif économique et conjoncturel lié à l'absence de neige ?
-
-#### Résolution 
-1. **Étape 1 - Identification des hypothèses :**
-   - Visa des textes fondamentaux : [[Art. L. 1221-20 C. trav.\|Art. L. 1221-20 C. trav.]], articles L. 1242-10 et L. 1242-11 du [[Code du travail\|Code du travail]]
-   - Si la rupture de la période d'essai est en principe libre et dispensée de motivation obligatoire lors de sa notification, elle ne confère pas à l'employeur un pouvoir discrétionnaire ou absolu : la rupture devient fautive si elle repose sur un motif détourné ou illicite.
-2. **Étape 2 - Déroulé de l'argumentation :**
-   - *Finalité exclusive de la période d'essai :* Aux termes de l'[[Art. L. 1221-20 C. trav.\|Art. L. 1221-20 C. trav.]], la période d'essai a pour objet unique de permettre à l'employeur d'évaluer les compétences professionnelles du salarié dans son travail et à ce dernier d'apprécier si les fonctions lui conviennent.
-   - *Caractérisation du détournement et de l'abus de droit :* Dès lors que l'employeur avance lui-même comme cause de rupture la fermeture anticipée de l'hôtel due au manque d'enneigement, la rupture repose sur un motif économique et extérieur, totalement étranger à la personne et aux aptitudes professionnelles de la salariée.
-   - *Sanction jurisprudentielle :* Rompre l'essai pour un motif non inhérent à la personne du travailleur prive l'essai de sa cause légitime et constitue un abus de droit ouvrant droit à réparation.
-3. **Étape 3 - Résultat final et vérification :**
-   - La Chambre sociale de la [[Cour de cassation\|Cour de cassation]] **casse et annule** l'arrêt d'appel (renvoi devant la cour d'appel de Chambéry).
-   - La salariée est fondée à obtenir des dommages-intérêts pour rupture abusive de la période d'essai.
-
-> [!check]- Remarques méthodologiques et pièges à éviter
-> - **Absence de motif $\neq$ liberté discrétionnaire :** Si l'employeur n'a pas à motiver formellement sa décision dans la lettre de rupture, tout motif réel invoqué ou établi qui s'avère étranger aux compétences professionnelles (difficultés économiques, discrimination, convenance personnelle) transforme la rupture en faute civile.
-> - Les aléas économiques de l'entreprise ne peuvent en aucun cas être reportés sur le salarié sous le couvert de l'essai.
+| Question clé | Règle applicable | Référence |
+| :--- | :--- | :--- |
+| **Motif de rupture de l'essai** | Uniquement lié aux compétences ; rupture économique = abusive | [[Cass. soc., 15 décembre 2010\|Cass. soc., 15 décembre 2010]] (*Le Galaxie*) |
+| **Preuve du renouvellement** | Accord exprès et non équivoque du salarié avant échéance (signature seule insuffisante) | [[Cass. soc., 8 juillet 2015\|Cass. soc., 8 juillet 2015]] (*Cobatis*) |
+| **Validité de la non-concurrence** | Conditions cumulatives (intérêt légitime, temps/espace, emploi, contrepartie financière) | [[Cass. soc., 10 juillet 2002\|Cass. soc., 10 juillet 2002]] (*Brossard*) |
+| **Validité de la mobilité** | Zone géographique précise, sans clause « tout établissement futur » ni mutation inter-sociétés | [[Cass. soc., 14 octobre 2008\|Cass. soc., 14 octobre 2008]] (*Emmaüs*), [[Cass. soc., 23 septembre 2009\|Cass. soc., 23 septembre 2009]] (*Renault*) |
+| **Mise en œuvre de la mobilité** | Contrôle de bonne foi et proportionnalité à la vie familiale | [[Cass. soc., 14 octobre 2008\|Cass. soc., 14 octobre 2008]] (*Pricewaterhouse*), [[Art. L. 1121-1 C. trav.\|Art. L. 1121-1 C. trav.]] |
 
 ---
 
-### Exercice 2 : Cass. soc., 8 juillet 2015
-- **Catégorie :** Analyse d'arrêt – Période d'essai (Conditions cumulatives et formalisme du renouvellement)
+## Partie I : Fiches d'arrêt
 
-> [!abstract] Énoncé synthétique
-> M. X a été engagé le 17 janvier 2011 en qualité de contrôleur de gestion par la société Cobatis (CDI prévoyant une période d'essai de 3 mois renouvelable). Le 8 avril 2011, l'employeur lui remet en main propre une lettre prolongeant l'essai de 3 mois jusqu'au 16 juillet 2011. Le salarié appose sa signature sous la mention manuscrite " lettre remise en main propre contre décharge ". Le 28 juin 2011, l'employeur lui notifie la fin de son essai. Contestant la rupture, le salarié saisit la juridiction prud'homale. La cour d'appel de Reims le déboute, retenant que la signature d'un cadre supérieur sans réserve établit sa volonté non équivoque de consentir au renouvellement. Le salarié forme un pourvoi en cassation.
-> 
-> **Question de droit posée :** La signature du salarié et la mention "remise en main propre contre décharge" suffisent-elles à manifester son accord au renouvellement de la période d'essai ?
+### Document 1 — [[Cass. soc., 15 décembre 2010\|Cass. soc., 15 décembre 2010]] (n° 09-42.273, *Hôtel Le Galaxie*)
 
-#### Résolution
-1. **Étape 1 - Identification des hypothèses :**
-   - Application de l'[[Art. L. 1221-21 C. trav.\|Art. L. 1221-21 C. trav.]]
-   - Pour être juridiquement valable, le renouvellement de l'essai suppose trois conditions cumulatives :
-     1. Être expressément prévu par un accord de branche étendu ;
-     2. Être stipulé dans la lettre d'engagement ou le contrat de travail originel ;
-     3. Avoir recueilli l'accord **exprès, clair et non équivoque** du salarié intervenu avant l'expiration de la période initiale.
-2. **Étape 2 - Déroulé de l'argumentation :**
-   - *Distinction entre décharge matérielle et acceptation contractuelle :* La signature sous la mention " lettre remise en main propre contre décharge " ne fait que certifier la remise physique de la lettre à date certaine afin de libérer l'employeur de la preuve de notification. Elle n'exprime aucune adhésion intellectuelle ou acceptation de fond du contenu.
-   - *Inopposabilité du statut de cadre supérieur :* La qualité professionnelle ou le haut niveau de qualification d'un salarié ne saurait suppléer l'exigence légale d'un consentement explicite. Le renouvellement ne peut résulter d'une déduction ou du silence du salarié.
-   - *Conséquence sur la nature du contrat :* Faute d'accord exprès formulé avant le 16 avril 2011, l'essai a définitivement pris fin à cette date. La relation contractuelle est devenue un [[CDI\|CDI]] définitif et consolidé.
-3. **Étape 3 - Résultat final et vérification :**
-   - La Chambre sociale de la [[Cour de cassation\|Cour de cassation]] **casse et annule** l'arrêt d'appel (renvoi devant la cour d'appel de Metz).
-   - La rupture intervenue le 28 juin 2011 s'analyse en un licenciement sans cause réelle et sérieuse, ouvrant droit à l'indemnité compensatrice de préavis, à l'indemnité légale de licenciement et à des dommages-intérêts.
-
-> [!check]- Remarques méthodologiques et pièges à éviter
-> - **Piège de l'émargement :** Ne jamais confondre l'émargement (qui prouve la simple date de réception) et l'acceptation contractuelle. Pour être valable, le document doit comporter une mention positive manuscrite du type : " Bon pour accord et acceptation expresse du renouvellement de la période d'essai ", suivie de la signature.
-> - **Antériorité stricte :** L'accord exprès doit impérativement intervenir avant le terme de la période d'essai initiale.
+- **Faits :** Mme X est engagée en CDD saisonnier de serveuse par l'Hôtel Le Galaxie à Villard-de-Lans (1er janv. au 31 mars 2007), avec une période d'essai de 10 jours. Dès le 8 janvier, l'employeur met fin à l'essai parce qu'il doit fermer l'hôtel faute de neige. La salariée saisit le [[Conseil de Prud'hommes\|Conseil de Prud'hommes]].
+- **Procédure :** La cour d'appel rejette la demande d'indemnisation pour rupture abusive de la période d'essai, estimant que l'essai de 10 jours n'était pas achevé au 8 janvier. La salariée forme un pourvoi.
+- **Question de droit :** *La rupture de la période d'essai décidée pour un motif conjoncturel étranger à la personne du salarié (fermeture d'un hôtel faute de neige) est-elle abusive ?*
+- **Solution :** **Cassation partielle** au visa des articles [[Art. L. 1221-20 C. trav.\|L. 1221-20]], [[Art. L. 1242-10 C. trav.\|L. 1242-10]], [[Art. L. 1242-11 C. trav.\|L. 1242-11]] C. trav. et ex-1382 (devenu [[Art. 1240 C. civ.\|Art. 1240 C. civ.]]). La période d'essai est exclusivement destinée à évaluer les qualités professionnelles du salarié ; la rupture motivée par la fermeture de l'hôtel pour défaut de neige est sans lien avec la personne du salarié, donc **abusive** (ouvrant droit à dommages-intérêts sur le terrain extracontractuel).
 
 ---
 
-### Exercice 3 : Cass. soc., 10 juillet 2002
-- **Catégorie :** Analyse d'arrêt – Clauses spécifiques (Arrêt de principe sur la licéité de la clause de non-concurrence)
+### Document 2 — [[Cass. soc., 8 juillet 2015\|Cass. soc., 8 juillet 2015]] (n° 14-11.762, *Cobatis*)
 
-> [!abstract] Énoncé synthétique
-> M. André a été engagé le 1er janvier 1993 comme responsable de magasin par la société Brossard. Son contrat comportait une clause de non-concurrence lui interdisant de s'installer à son compte pendant 2 ans dans la même branche et le même secteur, sans contrepartie financière. Licencié le 30 août 1996, il crée son entreprise le 10 mai 1997. L'ancien employeur le poursuit devant le [[Conseil de Prud'hommes\|Conseil de Prud'hommes]] pour obtenir le paiement de l'indemnité contractuelle de violation de la clause. La cour d'appel d'Angers condamne le salarié, estimant que l'existence d'une contrepartie pécuniaire n'est pas une condition de validité dès lors que la convention collective ne l'exige pas. Le salarié forme un pourvoi en cassation.
-> 
-> **Question de droit posée :** La contrepartie financière constitue-t-elle une condition de validité d'une clause de non-concurrence ?
-
-#### Résolution
-1. **Étape 1 - Identification des hypothèses :**
-   - Visa solennel du principe fondamental de libre exercice d'une activité professionnelle et de l'[[Art. L. 1121-1 C. trav.\|Art. L. 1121-1 C. trav.]] (ancien L. 120-2 du Code du travail).
-   - Portée des restrictions aux libertés fondamentales : La liberté du travail et d'entreprendre est garantie constitutionnellement ; toute clause contractuelle qui y porte atteinte doit impérativement satisfaire à un régime strict de proportionnalité et de compensation.
-2. **Étape 2 - Déroulé de l'argumentation :**
-   - *Attendu de principe fondamental de la Haute juridiction :* (arrêt 2002) 
-     > " Une clause de non-concurrence n'est licite que si elle est indispensable à la protection des intérêts légitimes de l'entreprise, limitée dans le temps et dans l'espace, qu'elle tient compte des spécificités de l'emploi du salarié et comporte l'obligation pour l'employeur de verser au salarié une contrepartie financière, ces conditions étant cumulatives. "
-   - *Caractère d'ordre public de la contrepartie financière :* Avant cet arrêt [[Cass. soc., 10 juillet 2002\|Cass. soc., 10 juillet 2002]], la jurisprudence n'imposait la contrepartie financière que si la convention collective le prévoyait. Ce grand arrêt de revirement pose une exigence autonome et absolue : toute clause sans contrepartie financière est frappée de nullité relative d'ordre public.
-   - *Conséquence sur la clause litigieuse :* La clause souscrite par M. André ne comportant aucune indemnité compensatrice, elle est nulle de plein droit. M. André n'a commis aucune faute en s'établissant à son compte.
-3. **Étape 3 - Résultat final et vérification :**
-   - La Chambre sociale de la [[Cour de cassation\|Cour de cassation]] **casse et annule sans renvoi** l'arrêt d'appel (application de l'article 627 al. 1 CPC).
-   - La société Brossard est intégralement déboutée de ses prétentions indemnitaires.
-
-> [!check]- Remarques méthodologiques et pièges à éviter
-> - **Les 5 conditions cumulatives :** Si une seule de ces 5 conditions fait défaut (durée excessive, territoire vague, emploi subalterne sans secret, ou absence d'indemnité), la clause est entièrement frappée de nullité.
-> - **Nullité relative :** Seul le salarié peut invoquer la nullité de la clause. L'employeur ne peut pas se prévaloir de sa propre négligence pour refuser de payer l'indemnité s'il a laissé le salarié respecter l'interdiction.
+- **Faits :** M. X est engagé le 17 janvier 2011 comme contrôleur de gestion (cadre) avec une période d'essai de 3 mois renouvelable. Le 8 avril 2011, l'employeur lui remet en main propre « contre décharge » un courrier notifiant le renouvellement de l'essai jusqu'au 16 juillet, que le salarié signe sans réserve. L'employeur rompt l'essai le 28 juin 2011 avant son placement en liquidation judiciaire.
+- **Procédure :** La cour d'appel de Reims (4 déc. 2013) juge la rupture intervenue en période d'essai valable, déduisant l'accord du salarié de sa signature non équivoque de cadre dirigeant. Le salarié forme un pourvoi.
+- **Question de droit :** *La seule signature du salarié sur la lettre remise en main propre notifiant la prolongation de la période d'essai suffit-elle à établir son accord au renouvellement ?*
+- **Solution :** **Cassation** au visa de l'article 1134 C. civ. (devenu [[Art. 1103 C. civ.\|Art. 1103 C. civ.]]). La seule signature apposée par le salarié pour accuser réception d'un courrier prolongeant la période d'essai ne vaut pas **accord exprès et non équivoque** à ce renouvellement ; faute de renouvellement régulier, la rupture intervenue après l'essai initial s'analyse en un licenciement sans cause réelle et sérieuse.
 
 ---
 
-### Exercice 4 : Cass. soc., 14 octobre 2008
-- **Catégorie :** Analyse d'arrêt – Clauses spécifiques (Validité de la clause de mobilité et interdiction du périmètre évolutif)
+### Document 3 — [[Cass. soc., 10 juillet 2002\|Cass. soc., 10 juillet 2002]] (n° 00-45.135, *Brossard*)
 
-> [!abstract] Énoncé synthétique
-> Mme X a été engagée le 1er janvier 2004 par l'Union des amis et compagnons d'Emmaüs (UACE) en qualité d'adjointe fédérale affectée à Bourges. Son contrat stipulait qu'elle " accepte par avance […] d'être affectée dans une communauté, en tant que responsable, en fonction des nécessités de l'UACE " et que la disponibilité portait sur toute la zone d'activité, à savoir l'ensemble du territoire où une association est ou sera implantée. Le 3 mars 2005, l'employeur lui notifie sa mutation à Tarare. Suite à son refus, elle est licenciée pour faute le 12 mai 2005. La cour d'appel de Bourges juge le licenciement fondé, considérant que la clause était claire et ne conférait pas un pouvoir unilatéral d'extension. La salariée se pourvoit en cassation.
-> 
-> **Question de droit posée :** Une clause de mobilité géographique peut-elle s'imposer unilatéralement à l'employeur ?
-
-#### Résolution
-1. **Étape 1 - Identification des hypothèses :**
-   - Application de l'article 1134 (devenu [[Art. 1103 C. civ.\|Art. 1103 C. civ.]]) du Code civil relatif à la force obligatoire et à la déterminabilité de l'objet contractuel.
-   - Validité de la clause de mobilité : Le salarié consentant à renoncer à la fixité de son lieu de travail, la zone d'application doit être définie de façon précise et invariable dès la souscription de l'engagement.
-1. **Étape 2 - Déroulé de l'argumentation :** (éléments de cours)
-   - *Principe jurisprudentiel de précision géographique :* Une clause de mobilité doit impérativement définir avec précision sa zone géographique d'application dès la conclusion du contrat et ne peut conférer à l'employeur le pouvoir d'en étendre unilatéralement la portée.
-   - *Prohibition des clauses à périmètre évolutif :* Le fait de prévoir une mobilité sur l'ensemble du territoire au fur et à mesure que de nouveaux établissements sont implantés confère à l'employeur un pouvoir potestatif d'étendre la zone à sa discrétion future. Une telle clause est nulle.
-   - *Légitimité du refus du salarié :* La clause étant nulle, la décision unilatérale de mutation imposée par l'employeur ne constitue plus un simple changement des conditions de travail, mais une **modification d'un élément essentiel du contrat de travail** exigeant l'accord exprès de la salariée. Le refus opposé par Mme X était donc légitime et ne constituait aucune faute.
-3. **Étape 3 - Résultat final et vérification :**
-   - La Chambre sociale de la [[Cour de cassation\|Cour de cassation]] **casse et annule** l'arrêt d'appel (renvoi devant la cour d'appel d'Orléans).
-   - Le licenciement consécutif au refus est déclaré sans cause réelle et sérieuse.
-
-> [!check]- Remarques méthodologiques et pièges à éviter
-> - **Clarté n'est pas licéité :** Même si la formule rédigée dans le contrat apparaît " claire " et comprise par le salarié, elle demeure nulle si elle autorise l'employeur à modifier unilatéralement le périmètre d'exécution en cours de contrat.
-> - Le périmètre doit être géographiquement fixe lors de l'embauche (ex. " région Normandie " ou " agglomération lilloise ").
+- **Faits :** M. X, engagé comme responsable d'entrepôt/vendeur-magasinier avec une clause de non-concurrence sans contrepartie financière, démissionne puis entre chez un concurrent. L'employeur saisit la juridiction prud'homale pour violation de la clause et réclame des dommages-intérêts.
+- **Procédure :** La cour d'appel condamne le salarié au motif que l'absence de contrepartie pécuniaire prévue par la clause n'en affectait pas la validité en l'absence de clause conventionnelle l'imposant. Le salarié forme un pourvoi.
+- **Question de droit :** *Une clause de non-concurrence dépourvue de toute contrepartie financière est-elle licite ?*
+- **Solution :** **Cassation partielle sans renvoi** (art. 627 al. 1er CPC, rejetant la demande indemnitaire de l'employeur) au visa du principe fondamental du libre exercice d'une activité professionnelle et de l'ex-article L. 120-2 (devenu [[Art. L. 1121-1 C. trav.\|Art. L. 1121-1 C. trav.]]). La Cour pose les conditions cumulatives (regroupées en 4 items dans le chapeau de l'arrêt, soit 5 exigences analytiques) :
+  1. Indispensable à la protection des **intérêts légitimes** de l'entreprise ;
+  2. Limitée dans le **temps** et dans l'**espace** ;
+  3. Adaptée aux **spécificités de l'emploi** du salarié ;
+  4. Assortie d'une **contrepartie financière** pour l'employeur (sérieuse et non dérisoire).
+- **Portée :** revirement historique protégeant le salarié même en l'absence de convention collective prévoyant d'indemnité.
 
 ---
 
-### Exercice 5 : Cass. soc., 14 octobre 2008 (Pricewaterhouse)
-- **Catégorie :** Analyse d'arrêt – Clauses spécifiques (Contrôle de proportionnalité et respect de la vie personnelle et familiale)
+### Document 4 — [[Cass. soc., 14 octobre 2008\|Cass. soc., 14 octobre 2008]] (n° 06-46.400 et 07-42.352, *Emmaüs*)
 
-> [!abstract] Énoncé synthétique
-> Mme X a été engagée le 26 janvier 2001 par la société Pricewaterhouse comme consultante à Marseille, avant de passer à temps partiel dans le cadre d'un congé parental le 6 juin 2003. Son contrat prévoyait que son poste était fixé à Marseille avec faculté de déplacements impliquant l'établissement temporaire de sa résidence sur place. Suite à son refus d'accepter une mission de 3 mois en région parisienne, l'employeur la licencie le 26 février 2004. La cour d'appel d'Aix-en-Provence la déboute de sa demande de dommages-intérêts pour licenciement abusif au motif que Paris est à quelques heures de trajet de Marseille, que l'activité subsiste et que la mauvaise foi de l'employeur n'est pas établie. La salariée forme un pourvoi en cassation.
-> 
-> **Question de droit posée :** Une clause de mobilité peut-elle porter atteinte au droit à une vie personnelle et familiale ?
-
-#### Résolution
-1. **Étape 1 - Identification des hypothèses :**
-   - Visa de l'[[Art. L. 1121-1 C. trav.\|Art. L. 1121-1 C. trav.]] (ancien L. 120-2 du Code du travail), de l'[[Art. 8 Conv. EDH\|Art. 8 Conv. EDH]] garantissant le droit au respect de la vie privée et familiale, et de l'article 1134 (devenu [[Art. 1103 C. civ.\|Art. 1103 C. civ.]]) du Code civil.
-   - Articulation entre pouvoir de direction et droits fondamentaux : Même lorsqu'une clause de mobilité est licite dans sa rédaction, sa mise en œuvre concrète ne doit pas emporter de restrictions disproportionnées aux droits fondamentaux du salarié.
-2. **Étape 2 - Déroulé de l'argumentation :**
-   - *Obligation d'un contrôle in concreto de proportionnalité :* Aux termes de l'[[Art. L. 1121-1 C. trav.\|Art. L. 1121-1 C. trav.]], nul ne peut apporter aux droits des personnes et aux libertés individuelles des restrictions qui ne seraient pas justifiées par la nature de la tâche à accomplir ni proportionnées au but recherché.
-   - *Situation spécifique de la salariée :* Mme X travaillait à temps partiel pour élever un jeune enfant dans le cadre légal d'un congé parental. Une affectation temporaire de trois mois à plusieurs centaines de kilomètres bouleversait intégralement l'équilibre de sa vie familiale.
-   - *Défaut de base légale :* La cour d'appel s'est bornée à constater l'absence de mauvaise foi de l'employeur et la brièveté des transports, sans rechercher si l'atteinte portée à la vie personnelle et familiale était indispensable aux intérêts de l'entreprise et proportionnée au but poursuivi.
-3. **Étape 3 - Résultat final et vérification :**
-   - La Chambre sociale de la [[Cour de cassation\|Cour de cassation]] **casse et annule** l'arrêt d'appel (renvoi devant la cour d'appel d'Aix-en-Provence autrement composée).
-   - En l'absence de justification proportionnée, le refus de la salariée est légitime et son licenciement est dénué de cause réelle et sérieuse.
-
-> [!check]- Remarques méthodologiques et pièges à éviter
-> - **Ne pas limiter le litige à la mauvaise foi patronale :** L'absence d'intention de nuire de l'employeur ne suffit pas à valider la mutation. Le juge doit opérer une balance rigoureuse entre l'intérêt économique objectif de l'entreprise et l'impact sur la vie personnelle et familiale du travailleur.
-> - Le statut de temps partiel ou la situation de congé parental renforcent la protection du salarié face aux déplacements imposés.
+- **Faits :** Mme X est engagée le 1er janvier 2004 par l'UACE (Emmaüs) à Bourges avec une clause l'obligeant à accepter par avance toute affectation « dans une communauté [...] en fonction des nécessités de l'UACE » sous peine de licenciement. L'employeur lui indique ensuite que la mobilité couvre toute implantation sur le territoire français, puis la licencie le 12 mai 2005 après son refus de rejoindre Tarare.
+- **Procédure :** La cour d'appel de Bourges (27 oct. 2006) juge la clause claire et régulière. La salariée forme un pourvoi.
+- **Question de droit :** *Une clause de mobilité qui ne délimite pas précisément sa zone géographique et permet à l'employeur d'en étendre unilatéralement le périmètre est-elle valable ?*
+- **Solution :** **Cassation partielle** au visa de l'article 1134 C. civ. ([[Art. 1103 C. civ.\|Art. 1103 C. civ.]]). Une clause de mobilité doit **définir de façon précise sa zone géographique d'application** et ne peut conférer à l'employeur le pouvoir d'en **étendre unilatéralement la portée**. Toute clause visant « tout établissement futur » ou territoire fluctuant est donc nulle.
 
 ---
 
-### Exercice 6 : Cass. soc., 23 septembre 2009
-- **Catégorie :** Analyse d'arrêt – Clauses spécifiques (Nullité de la mobilité intragroupe et autonomie des personnes morales)
+### Document 5 — [[Cass. soc., 14 octobre 2008\|Cass. soc., 14 octobre 2008]] (n° 07-40.523, *Pricewaterhouse*)
 
-> [!abstract] Énoncé synthétique
-> M. X a été engagé en 1999 par la société Renault France Automobiles (devenue Réagroup) en qualité de responsable marketing sur le site de Caen. En janvier 2004, il signe un avenant contenant une promotion et une clause de mobilité stipulant qu'il pourra être amené à exercer ses fonctions dans toute autre société de Renault France Automobile, avec signature d'un nouveau contrat de travail auprès de la société d'accueil. Ayant refusé une mutation dans une autre filiale du groupe, il est licencié pour non-respect de sa clause de mobilité le 3 janvier 2006. La cour d'appel de Caen déclare le licenciement fondé sur une cause réelle et sérieuse, qualifiant la mutation d'un simple changement des conditions de travail relevant du pouvoir de direction. Le salarié se pourvoit en cassation.
-> 
-> **Question de droit posée :** Une clause de mobilité peut-elle contraindre un salarié à être muté auprès d'une autre personne morale ?
-
-#### Résolution
-1. **Étape 1 - Identification des hypothèses :**
-   - Visa d'ordre public de l'article [[Art. L. 1222-1 C. trav.\|Art. L. 1222-1 C. trav.]] et principe selon lequel le contrat de travail est conclu *intuitu personae*. (de bonne foi)
-   - Problématique de l'autonomie juridique des sociétés d'un groupe : Chaque filiale jouit d'une personnalité morale propre et distincte.
-2. **Étape 2 - Déroulé de l'argumentation :**
-   - *Principe fondamental d'interdiction :* " Un salarié ne peut accepter par avance un changement d'employeur ".
-   - *Inopposabilité de l'appartenance au groupe :* La clause de mobilité ne peut déployer ses effets qu'au sein de l'entreprise juridique signataire (entre ses divers établissements ou succursales). Dès lors qu'une mutation implique la conclusion d'un nouveau contrat ou le passage sous la subordination d'une filiale distincte, elle réalise une cession ou novation de contrat.
-   - *Nullité absolue de la clause :* La clause prévoyant une affectation obligatoire dans une autre société du groupe est nulle de plein droit. L'employeur ne peut pas s'en prévaloir pour sanctionner le refus du salarié.
-3. **Étape 3 - Résultat final et vérification :**
-   - La Chambre sociale de la [[Cour de cassation\|Cour de cassation]] **casse et annule** partiellement l'arrêt d'appel (renvoi devant la cour d'appel de Rennes).
-   - Le refus de changer d'employeur ne constituant aucune faute, le licenciement prononcé est dépourvu de cause réelle et sérieuse.
-
-> [!check]- Remarques méthodologiques et pièges à éviter
-> - **Distinction Entreprise / Groupe :** En droit du travail, le pouvoir de direction ne s'exerce qu'au sein de la personne morale employeur. Une clause de mobilité intragroupe est systématiquement nulle.
-> - La mutation intragroupe requiert impérativement une convention tripartite concertée avec accord exprès et contemporain du salarié.
+- **Faits :** Une consultante engagée en 2001 à Marseille (passée à temps partiel en juin 2003 dans le cadre d'un congé parental) a une clause contractuelle prévoyant des déplacements en France et à l'étranger avec établissement temporaire de résidence. Ayant refusé une mission de 3 mois en région parisienne, elle est licenciée le 26 février 2004.
+- **Procédure :** La cour d'appel d'Aix-en-Provence (30 nov. 2006) valide le licenciement, jugeant que la mission restait temporaire sans mauvaise foi patronale démontrée. La salariée forme un pourvoi.
+- **Question de droit :** *Même lorsque la clause de mobilité est valable dans son principe, le juge doit-il contrôler que sa mise en œuvre ne porte pas une atteinte disproportionnée au droit du salarié à une vie personnelle et familiale ?*
+- **Solution :** **Cassation** au visa des articles ex-L. 120-2 ([[Art. L. 1121-1 C. trav.\|Art. L. 1121-1 C. trav.]]) et 1134 C. civ. ([[Art. 1103 C. civ.\|Art. 1103 C. civ.]]). Les juges du fond ont privé leur décision de base légale en omettant de rechercher si la mutation ne portait pas **atteinte au droit à une vie personnelle et familiale** ([[Art. 8 Conv. EDH\|Art. 8 Conv. EDH]]) et si une telle atteinte était **justifiée par la tâche à accomplir et proportionnée au but recherché**. La Cour contrôle donc la **mise en œuvre** indépendamment de la validité abstraite de la clause.
 
 ---
 
-# Partie II : Cas pratiques (Entreprise Sheldon C.)
+### Document 6 — [[Cass. soc., 23 septembre 2009\|Cass. soc., 23 septembre 2009]] (n° 07-44.200, *Renault*)
 
-### Exercice 7 : Cas pratique 1
-- **Catégorie :** Cas pratique – Clauses spécifiques (Clause de non-concurrence et encadrement de la période d'essai cadre)
+- **Faits :** Engagé en 1999 chez Renault France Automobile à Caen, un responsable marketing signe en 2004 un avenant intégrant une clause de mobilité vers « toute autre société de Renault France Automobile » avec conclusion d'un nouveau contrat auprès de la société d'accueil. Refusant sa mutation vers une filiale du groupe, il est licencié le 3 janvier 2006.
+- **Procédure :** La cour d'appel de Caen (29 juin 2007) juge le licenciement fondé sur une cause réelle et sérieuse. Le salarié forme un pourvoi ; la [[Cour de cassation\|Cour de cassation]] **soulève d'office** un moyen de pur droit.
+- **Question de droit :** *Une clause de mobilité peut-elle valablement imposer par avance au salarié une mutation vers une autre société, même appartenant au même groupe ou à la même UES ?*
+- **Solution :** **Cassation partielle** au visa de l'[[Art. L. 1222-1 C. trav.\|Art. L. 1222-1 C. trav.]] Un salarié **ne peut accepter par avance un changement d'employeur** ; la clause prévoyant toute mutation dans une autre société est **nulle**, peu important l'appartenance au même groupe ou à la même unité économique et sociale (UES).
+
+---
+
+## Partie II : Cas pratiques — Recrutement chez Sheldon
+
+### Cas pratique n° 1 — Penny H. (Responsable commerciale, cadre à Caen)
 
 > [!abstract] Énoncé synthétique
-> Sheldon C., dirigeant d'une entreprise de fabrication de trains miniatures (site de Caen et établissement à Lille), recrute Penny H. comme responsable commerciale cadre à Caen. Sheldon souhaite :
-> 1. Lui interdire en cas de départ d'entrer au service d'un concurrent en Basse-Normandie, dans le Nord-Pas-de-Calais, et dans les Bouches-du-Rhône (où il a le projet d'ouvrir un magasin d'ici 5 à 10 ans).
-> 2. Prévoir une période d'essai permettant de s'en séparer facilement au cours de l'année si compétences insuffisantes, ou si les résultats financiers ne permettent plus d'assumer son salaire. La convention de branche étendue prévoit pour les cadres une période d'essai de 3 mois renouvelable une fois.
-> 
-> **Questions :** Proposer les clauses adaptées, déterminer leurs conditions de validité, leurs avantages, leurs limites et identifier les erreurs juridiques de Sheldon.
+> Sheldon recrute Penny H. comme responsable commerciale (statut cadre) basée à Caen, avec prospection clientèle dans plusieurs départements (Normandie / Nord) et projet éventuel d'un magasin dans les Bouches-du-Rhône à 5 ou 10 ans. La convention collective de branche étendue (accord postérieur au 26 juin 2008 à vérifier) prévoit pour les cadres une période d'essai de 3 mois renouvelable une fois et une contrepartie financière minimale de non-concurrence. Sheldon souhaite éviter que Penny ne parte chez un concurrent et pouvoir se séparer facilement d'elle au cours de la première année si l'activité est insuffisante pour financer son salaire.
 
 #### Résolution
 
-##### A. Sur la clause de non-concurrence de Penny
-1. **Étape 1 - Identification des hypothèses et règles de droit (Majeure) :**
-   - Selon l'arrêt de principe [[Cass. soc., 10 juillet 2002\|Cass. soc., 10 juillet 2002]], la clause de non-concurrence n'est licite que si elle réunit 5 conditions cumulatives :
-     1. Être indispensable à la protection des intérêts légitimes de l'entreprise ;
-     2. Être limitée dans le temps et dans l'espace ;
-     3. Tenir compte des spécificités de l'emploi (permettre au salarié de continuer à exercer son métier) ;
-     4. Être proportionnée ;
-     5. Comporter une contrepartie financière obligatoire, non dérisoire, versée quel que soit le mode de rupture ([[Cass. soc., 18 janvier 2018\|Cass. soc., 18 janvier 2018]]).
-1. **Étape 2 - Déroulé de l'argumentation appliquée (Mineure) :**
-   - *Intérêt légitime et spécificité de l'emploi :* Penny est recrutée comme responsable commerciale cadre. Elle sera en contact direct avec les clients et détiendra les tarifs, secrets de fabrication et données stratégiques. L'entreprise a un intérêt légitime à se protéger.
-   - *Délimitation géographique :*
-     - Basse-Normandie (site principal de Caen) et Nord-Pas-de-Calais (établissement de Lille) : zones réelles d'activité commerciale actuelle de l'entreprise $\Rightarrow$ licite.
-     - Bouches-du-Rhône : Sheldon n'y détient aucune clientèle actuelle, mais un simple projet hypothétique à 5 ou 10 ans. L'atteinte à la liberté du travail ne peut être justifiée par une expansion future incertaine. L'inclusion des Bouches-du-Rhône est illicite et disproportionnée.
-   - *Contrepartie financière :* Obligation de verser une indemnité substantielle (habituellement entre 30 % et 40 % du salaire mensuel brut) pendant toute la période d'interdiction, même en cas de licenciement ou de rupture en période d'essai.
-3. **Étape 3 - Résultat final, rédaction et conseil :**
-   - **Proposition de clause rédigée :**
-     > " **Article X - Clause de non-concurrence :** En cas de rupture du présent contrat de travail pour quelque motif que ce soit, Mme Penny H. s'interdit d'entrer au service d'une entreprise concurrente fabriquant ou commercialisant des trains électriques miniatures et articles de modélisme ferroviaire, ou de s'installer directement ou indirectement pour son propre compte dans cette activité. Cette interdiction est strictement limitée aux territoires des départements de Basse-Normandie et du Nord-Pas-de-Calais, pour une durée d'une (1) année à compter de la date de cessation effective de ses fonctions. Pendant toute la durée de cette interdiction, la société versera à Mme Penny H. une contrepartie financière mensuelle brute égale à 40 % de la moyenne de sa rémunération brute mensuelle perçue au cours des douze derniers mois. L'entreprise se réserve toutefois la faculté de renoncer unilatéralement au bénéfice de la présente clause, sous réserve de notifier expressément cette dispense par lettre recommandée avec accusé de réception dans un délai de 15 jours suivant la notification de la rupture. "
-   - **Avantages et limites :**
-     - *Avantages :* Évite le détournement déloyal de clientèle et de savoir-faire sur les zones d'implantation de Sheldon.
-     - *Limites :* Coût financier élevé (obligation de payer la contrepartie chaque mois, sous peine de libérer la salariée) ; obligation formelle de renonciation expresse dans les délais sous peine d'être redevable de l'indemnité.
+1. **Réponse directe**
+   - Sheldon peut insérer une **clause de non-concurrence** limitée à **12 mois** et aux seuls départements de prospection actuelle ou effective (Calvados, Manche, Orne, Nord, Pas-de-Calais — **en excluant les Bouches-du-Rhône**), et une **période d'essai de 3 mois renouvelable une fois** (6 mois max). En revanche, l'essai ne couvre pas toute l'année et **ne peut pas être rompu pour insuffisance de résultats financiers de l'entreprise**.
 
-##### B. Sur la clause de période d'essai de Penny
-1. **Étape 1 - Identification des hypothèses et règles de droit (Majeure) :**
-   - Durée légale pour les cadres : 4 mois maximum ([[Art. L. 1221-19 C. trav.\|Art. L. 1221-19 C. trav.]]).
-   - Articulation avec la convention collective : Selon l'[[Art. L. 1221-21 C. trav.\|Art. L. 1221-21 C. trav.]], les durées plus courtes fixées par des accords de branche étendus conclus après le 25 juin 2008 s'imposent légalement. La convention prévoyant 3 mois renouvelables une fois, la durée maximale est donc de $3\text{ mois} \times 2 = 6\text{ mois}$.
-   - Finalité d'ordre public : Selon l'[[Art. L. 1221-20 C. trav.\|Art. L. 1221-20 C. trav.]], l'essai est exclusivement réservé à l'évaluation des compétences professionnelles.
-2. **Étape 2 - Déroulé de l'argumentation appliquée (Mineure) :**
-   - *Illégalité d'un essai sur " l'année qui vient " :* Fixer un essai supérieur au plafond conventionnel de 6 mois est formellement interdit. Dès le premier jour du 7e mois, Penny sera automatiquement en CDI définitif.
-   - *Abus de droit en cas de rupture pour motif économique :* Rompre l'essai au motif que " les résultats financiers ne permettent plus d'assumer son salaire " constitue un détournement de la période d'essai pour masquer un licenciement économique ([[Cass. soc., 15 décembre 2010\|Cass. soc., 15 décembre 2010]]). Sheldon commettrait une faute engageant sa responsabilité civile.
-   - *Exigence d'un accord exprès :* Sheldon ne pourra pas renouveler l'essai de son propre chef. Il devra obtenir l'accord exprès et écrit de Penny avant la fin du 3e mois ([[Cass. soc., 8 juillet 2015\|Cass. soc., 8 juillet 2015]]).
-1. **Étape 3 - Résultat final et rédaction :**
-   - **Proposition de clause d'essai :**
-     > " **Article Y - Période d'essai :** Le présent contrat ne deviendra définitif qu'à l'issue d'une période d'essai de trois (3) mois de travail effectif. Conformément aux dispositions de la convention collective de branche étendue applicable, cette période d'essai pourra être éventuellement renouvelée une fois, pour une nouvelle durée maximale de trois (3) mois, sous réserve d'un accord écrit et exprès intervenu entre les parties avant le terme de la période initiale. Conformément aux dispositions des articles L. 1221-25 et L. 1221-26 du Code du travail, chacune des parties pourra mettre fin au contrat pendant la période d'essai sous réserve du respect du délai de prévenance légal. "
+2. **A. La clause de non-concurrence**
+   - **Majeure :** la clause n'est licite que si elle réunit cumulativement les exigences de [[Cass. soc., 10 juillet 2002\|Cass. soc., 10 juillet 2002]] (intérêt légitime indispensable, limitation temporelle et spatiale, adéquation à l'emploi, contrepartie financière sérieuse respectant au moins le minimum conventionnel, [[Art. L. 2254-1 C. trav.\|Art. L. 2254-1 C. trav.]]). Trop large ou sans contrepartie, elle est nulle (ou éventuellement cantonnée par le juge) ; son respect alors qu'elle est nulle ouvre droit à dommages-intérêts.
+   - **Mineure :**
+     - *Intérêt légitime et emploi :* en tant que responsable commerciale, Penny détient la connaissance des clients, tarifs et marges : le risque de détournement justifie la protection ;
+     - *Espace :* limiter aux départements effectivement prospectés ou exploités (Calvados, Manche, Orne, Nord, Pas-de-Calais). **Exclure les Bouches-du-Rhône** : un projet à 5-10 ans est purement hypothétique et ne caractérise aucun intérêt légitime actuel ;
+     - *Temps et contrepartie :* une durée de **12 mois** (jusqu'à 24 mois si justifié) et une contrepartie mensuelle égale à **`[…] %` (au moins le minimum conventionnel)** de la moyenne brute des 12 derniers mois sont adaptées.
+   - **Clause proposée :**
+     > *Article X — Non-concurrence :* « À la cessation du contrat, quelle qu'en soit la cause, Mme H. s'interdit pendant douze mois d'exercer, pour son compte ou celui d'un tiers, des fonctions commerciales similaires dans une entreprise fabriquant ou vendant des trains électriques miniatures, dans les départements du Calvados, de la Manche, de l'Orne, du Nord et du Pas-de-Calais. En contrepartie, la société versera chaque mois pendant l'application de l'interdiction une indemnité égale à [...] % (au moins égale au minimum conventionnel) du salaire mensuel brut moyen des douze derniers mois. La société pourra renoncer à l'application de la clause par LRAR dans les quinze jours suivant la notification de la rupture. »
+   - *Avantages / limites :* protège la clientèle et le savoir-faire ; en contrepartie, coûte l'indemnité pendant un an et expose au contentieux en cas d'extension géographique excessive.
 
-> [!check]- Remarques méthodologiques et pièges à éviter
-> - **Confusion des motifs :** Ne jamais mélanger difficultés économiques et période d'essai. Une insuffisance de trésorerie impose la procédure légale de licenciement pour motif économique, jamais la rupture d'essai.
-> - **Territoires futurs prohibés :** Les projets d'expansion à long terme ne peuvent jamais justifier une clause de non-concurrence immédiate.
+3. **B. La période d'essai**
+   - **Majeure :** pour un cadre, la loi plafonne l'essai à **4 mois** initiaux ([[Art. L. 1221-19 C. trav.\|Art. L. 1221-19 C. trav.]]) et **8 mois** renouvellement inclus si un accord de branche étendu le prévoit ([[Art. L. 1221-21 C. trav.\|Art. L. 1221-21 C. trav.]]). Par dérogation, un accord collectif conclu **après la publication de la [[Loi du 25 juin 2008\|Loi du 25 juin 2008]] (26 juin 2008)** peut prévoir des durées plus courtes impératives ([[Art. L. 1221-22 C. trav.\|Art. L. 1221-22 C. trav.]]). Essai et renouvellement doivent être stipulés expressément ([[Art. L. 1221-23 C. trav.\|Art. L. 1221-23 C. trav.]]) et le renouvellement requiert l'accord exprès et écrit du salarié avant le terme initial ([[Cass. soc., 8 juillet 2015\|Cass. soc., 8 juillet 2015]]). L'employeur doit respecter les délais de prévenance de l'[[Art. L. 1221-25 C. trav.\|Art. L. 1221-25 C. trav.]] (24 h < 8 j ; 48 h de 8 j à 1 mois ; 2 semaines > 1 mois ; 1 mois > 3 mois), qui ne peuvent prolonger l'essai. Enfin, la rupture doit reposer sur l'appréciation des compétences et jamais sur un motif économique ([[Art. L. 1221-20 C. trav.\|Art. L. 1221-20 C. trav.]], [[Cass. soc., 15 décembre 2010\|Cass. soc., 15 décembre 2010]]).
+   - **Mineure :** Sheldon doit vérifier que la convention collective prévoyant **3 mois + 3 mois (6 mois)** est bien étendue et postérieure au 26 juin 2008, auquel cas il ne peut dépasser 6 mois au total. Il ne pourra pas attendre « au cours de l'année » après le 6e mois ([[Licenciement\|Licenciement]] exigé ensuite), ni rompre au motif que la trésorerie ne permet pas de payer Penny (rupture abusive = dommages-intérêts, [[Art. 1240 C. civ.\|Art. 1240 C. civ.]]).
+   - **Clause proposée :**
+     > *Article Y — Période d'essai :* « Le présent contrat est soumis à une période d'essai de trois mois à compter de la prise de fonctions. Elle pourra être renouvelée une fois pour une durée maximale de trois mois, conformément à la convention collective applicable, sous réserve de l'accord exprès et écrit de la salariée recueilli avant le terme de la période initiale. Chaque partie pourra y mettre fin en respectant le délai de prévenance légal ([[Art. L. 1221-25 C. trav.\|Art. L. 1221-25 C. trav.]], [[Art. L. 1221-26 C. trav.\|Art. L. 1221-26 C. trav.]]). »
 
 ---
 
-### Exercice 8 : Cas pratique 2
-- **Catégorie :** Cas pratique – Clauses spécifiques (Incompatibilité de la non-concurrence avec un poste d'exécution & principe de faveur)
+### Cas pratique n° 2 — Leonard H. (Agent d'entretien, employé à Caen)
 
 > [!abstract] Énoncé synthétique
-> Sheldon envisage de recruter Leonard H. pour nettoyer la poussière des ateliers de Caen, avec le statut d'employé. Sheldon souhaite :
-> 1. Lui appliquer les mêmes clauses qu'à Penny (non-concurrence et période d'essai cadre) ;
-> 2. Abaisser la contrepartie financière de la clause de non-concurrence à 30 % du salaire, alors que la convention collective prévoit 40 %.
-> 
-> **Question :** Tout cela vous paraît-il juridiquement envisageable ?
+> Sheldon recrute Leonard H. comme agent d'entretien (catégorie employé) pour le nettoyage des ateliers à Caen. Il veut lui imposer une clause de non-concurrence « y compris pendant la période d'essai » avec une contrepartie réduite à 30 % (au lieu des 40 % conventionnels), ainsi qu'une période d'essai la plus longue possible.
 
 #### Résolution
-1. **Étape 1 - Identification des hypothèses (Majeure) :**
-   - Validité de la non-concurrence : La première condition posée par [[Cass. soc., 10 juillet 2002\|Cass. soc., 10 juillet 2002]] exige que la clause soit **indispensable à la protection des intérêts légitimes de l'entreprise** au regard des fonctions réelles du salarié ([[Cass. soc., 18 décembre 1997\|Cass. soc., 18 décembre 1997]]).
-   - Hiérarchie des normes et principe de faveur (article L. 2251-1 du Code du travail) : Les stipulations d'une convention collective étendue s'imposent au contrat de travail, sauf dispositions contractuelles plus favorables au salarié.
-   - Période d'essai légale des employés : Durée maximale impérative de 2 mois fixée par l'[[Art. L. 1221-19 C. trav.\|Art. L. 1221-19 C. trav.]].
-2. **Étape 2 - Déroulé de l'argumentation juridique (Mineure) :**
-   - *1. Sur l'illicéité radicale de la clause de non-concurrence :* Leonard est employé pour nettoyer les ateliers. Il n'a aucun accès aux secrets industriels, aucune compétence technique sur la fabrication des trains miniatures, et aucun contact avec la clientèle ou les fournisseurs. Une clause de non-concurrence imposée à un agent de nettoyage ne répond à aucun intérêt légitime de protection de l'entreprise : elle est disproportionnée, abusive et **nulle de plein droit**.
-   - *2. Sur la minoration de la contrepartie financière à 30 % :* La convention collective étendue impose un plancher obligatoire de 40 %. Proposer 30 % constitue une dérogation *in pejus* (défavorable au salarié) formellement illicite. Si la clause était licite, Leonard pourrait exiger le versement du taux plein de 40 %.
-   - *3. Sur la période d'essai :* Leonard a le statut d'employé. Lui appliquer l'essai des cadres (3 ou 4 mois) viole l'[[Art. L. 1221-19 C. trav.\|Art. L. 1221-19 C. trav.]]. Sa période d'essai ne peut excéder 2 mois au départ.
-3. **Étape 3 - Résultat final et vérification :**
-   - Rien de ce que propose Sheldon n'est envisageable :
-     1. Aucune clause de non-concurrence ne peut lui être imposée.
-     2. La réduction de l'indemnité à 30 % est prohibée par le principe de faveur.
-     3. La période d'essai doit être strictement cantonnée au statut employé (2 mois maximum).
 
-> [!check]- Remarques méthodologiques et pièges à éviter
-> - **L'illusion de la clause standard :** Un employeur ne peut pas appliquer des " clauses types " uniformes à l'ensemble du personnel. Les clauses attentatoires aux libertés s'apprécient poste par poste (*in concreto*).
+1. **Réponse directe**
+   - La clause de non-concurrence est **nulle** pour un agent d'entretien (défaut d'intérêt légitime et d'adéquation à l'emploi) et ne peut en aucun cas réduire la contrepartie de 40 % à 30 %. Pendant le contrat (y compris l'essai), seule l'**obligation de loyauté** joue, sans clause ni indemnité. La période d'essai d'un employé est limitée à **2 mois**, renouvelable à 4 mois **uniquement si** l'accord de branche étendu le prévoit aussi pour les employés.
+
+2. **A. La clause de non-concurrence et la contrepartie (30 % vs 40 %)**
+   - **Majeure :** les conditions cumulatives de [[Cass. soc., 10 juillet 2002\|Cass. soc., 10 juillet 2002]] s'imposent à tout emploi, sous le contrôle de proportionnalité de l'[[Art. L. 1121-1 C. trav.\|Art. L. 1121-1 C. trav.]] En vertu de l'[[Art. L. 2254-1 C. trav.\|Art. L. 2254-1 C. trav.]] (principe de faveur), le contrat individuel ne peut déroger à la convention collective que dans un sens **plus favorable** au salarié.
+   - **Mineure :** un agent d'entretien nettoyant des ateliers n'accède ni à la clientèle, ni aux secrets commerciaux ou procédés stratégiques. Aucun intérêt légitime ne justifie d'entraver sa liberté de travailler : la clause est disproportionnée et nulle. En outre, même valable, stipuler 30 % au lieu des 40 % conventionnels violerait l'[[Art. L. 2254-1 C. trav.\|Art. L. 2254-1 C. trav.]], exposant Sheldon à devoir payer le différentiel.
+
+3. **B. Double lecture de la clause « y compris pendant la période d'essai »**
+   - **Majeure & Mineure :** la formule recouvre deux hypothèses distinctes :
+     1. *Après rupture de la période d'essai :* elle reste soumise à toutes les conditions de validité de [[Cass. soc., 10 juillet 2002\|Cass. soc., 10 juillet 2002]] (y compris la contrepartie financière), et demeure **nulle** faute d'intérêt légitime pour un agent d'entretien ;
+     2. *Pendant l'exécution de la période d'essai :* le contrat de travail est déjà en cours, de sorte que Leonard est tenu de plein droit par l'**obligation légale de loyauté** ([[Art. L. 1222-1 C. trav.\|Art. L. 1222-1 C. trav.]]), qui lui interdit toute concurrence déloyale **sans qu'aucune clause ni contrepartie financière** soit nécessaire.
+
+4. **C. La période d'essai de l'employé**
+   - **Majeure & Mineure :** pour les ouvriers et employés, l'[[Art. L. 1221-19 C. trav.\|Art. L. 1221-19 C. trav.]] plafonne l'essai initial à **2 mois**, renouvelable une fois jusqu'à **4 mois maximum** seulement si un accord de branche étendu le prévoit pour cette catégorie ([[Art. L. 1221-21 C. trav.\|Art. L. 1221-21 C. trav.]]). L'énoncé ne mentionnant le renouvellement conventionnel que pour les cadres, Sheldon devra vérifier le texte de branche pour les employés avant de prévoir tout renouvellement (sous les mêmes garanties qu'en CP 1 : stipulation expresse [[Art. L. 1221-23 C. trav.\|Art. L. 1221-23 C. trav.]], accord exprès [[Cass. soc., 8 juillet 2015\|Cass. soc., 8 juillet 2015]], prévenance [[Art. L. 1221-25 C. trav.\|Art. L. 1221-25 C. trav.]] et motif non abusif [[Cass. soc., 15 décembre 2010\|Cass. soc., 15 décembre 2010]]).
 
 ---
 
-### Exercice 9 : Cas pratique 3
-- **Catégorie :** Cas pratique – Clauses spécifiques (Clause de mobilité géographique, détournement de pouvoir et conciliation vie privée)
+### Cas pratique n° 3 — Howard W. (Contrôleur qualité, technicien — Mobilité, tenue vestimentaire & situation familiale)
 
 > [!abstract] Énoncé synthétique
-> Sheldon recrute Howard W. comme technicien contrôleur qualité à Caen. Il souhaite :
-> 1. Se réserver la possibilité de le muter à Lille, voire à Marseille si un futur établissement voit le jour.
-> 2. Motif inavoué : Sheldon ne supporte pas son style vestimentaire contestable et veut l'éloigner.
-> 3. Obstacle redouté : Howard s'est récemment marié avec Bernadette, par ailleurs enceinte.
-> 
-> **Question :** Proposer une clause de mobilité adaptée, analyser les risques juridiques liés au motif et à la situation personnelle, et exposer ses avantages et inconvénients.
+> Sheldon recrute Howard W. en qualité de contrôleur qualité (technicien) à Caen. Il veut insérer une clause de mobilité vers Lille (établissement existant) et vers Marseille (où un site pourrait ouvrir dans quelques années). En outre, Sheldon déteste le style vestimentaire jugé excentrique d'Howard et souhaiterait pouvoir l'éloigner pour ce motif ; il hésite enfin à adapter la clause car Howard est marié et son épouse attend un enfant.
 
 #### Résolution
-1. **Étape 1 - Identification des hypothèses et règles applicables (Majeure) :**
-   - Délimitation de la clause : Doit déterminer avec précision sa zone géographique d'application dès l'origine sans possibilité d'extension unilatérale future ([[Cass. soc., 14 octobre 2008\|Cass. soc., 14 octobre 2008]], Emmaüs).
-   - Exécution de bonne foi et intérêt de l'entreprise : La mise en œuvre de la mobilité doit être dictée exclusivement par l'intérêt objectif de l'entreprise ([[Cass. soc., 23 février 2005\|Cass. soc., 23 février 2005]]).
-   - Libertés individuelles et vie personnelle : L'employeur ne peut porter atteinte à la liberté vestimentaire ([[Art. L. 1121-1 C. trav.\|Art. L. 1121-1 C. trav.]]) ni à la vie personnelle et familiale ([[Art. 8 Conv. EDH\|Art. 8 Conv. EDH]], [[Cass. soc., 14 octobre 2008\|Cass. soc., 14 octobre 2008]], Pricewaterhouse).
-1. **Étape 2 - Déroulé de l'argumentation appliquée (Mineure) :**
-   - *Périmètre territorial de la clause :* Viser Lille (établissement secondaire existant) est licite. En revanche, viser " Marseille si le futur établissement voit le jour " est une clause à périmètre évolutif unilatéral, sanctionnée par la **nullité intégrale** de la clause. Marseille doit impérativement être retiré.
-   - *Détournement de pouvoir lié au style vestimentaire :* La liberté de se vêtir est une liberté individuelle. Le style contestable d'Howard ne peut justifier une sanction ou un éloignement forcé dès lors qu'il n'est pas en contact avec la clientèle et ne pose aucun problème de sécurité. Muter Howard pour ce motif constitue un détournement de pouvoir et un abus caractérisé.
-   - *Impact de la situation familiale (grossesse de Bernadette) :* Imposer une mutation précipitée de Caen à Lille à un salarié dont l'épouse est enceinte porte une atteinte excessive et disproportionnée à sa vie familiale. Sans délai de prévenance raisonnable (au minimum 2 mois) et sans justification impérieuse, Howard pourra légitimement refuser la mutation sans commettre d'insubordination.
-3. **Étape 3 - Résultat final, rédaction et conseil :**
-   - **Proposition de clause conforme :**
-     > " **Article Z - Mobilité géographique :** M. Howard W. est engagé pour exercer ses fonctions de contrôleur qualité sur le site de l'entreprise implanté à Caen. Toutefois, afin de répondre aux nécessités techniques et d'organisation de la production, la société se réserve la faculté de muter M. Howard W. sur son établissement secondaire situé à Lille. La mise en œuvre de cette mobilité géographique sera subordonnée au respect d'un délai de prévenance minimal de deux (2) mois notifié par écrit. La société prendra en charge les frais de déplacement et de réinstallation selon les modalités en vigueur au sein de l'entreprise. "
-   - **Avantages et inconvénients pour Sheldon :**
-     - *Avantages :* Permet d'adapter les ressources de contrôle qualité entre Caen et Lille sans devoir modifier le contrat de travail.
-     - *Inconvénients :* Impossible d'inclure des implantations futures par avance (une mutation à Marseille exigera un avenant consenti par Howard le moment venu) ; obligation de justifier d'un intérêt réel et objectif d'entreprise lors de chaque mise en œuvre, sous peine de nullité de la sanction en cas de litige.
 
-> [!check]- Remarques méthodologiques et pièges à éviter
-> - **Double niveau de contrôle :** Toujours distinguer la validité formelle de la clause (définition géographique stricte) et la régularité de sa mise en œuvre pratique (délai de prévenance, absence d'abus de droit, proportionnalité face à la vie privée).
-> - La clause de mobilité ne doit jamais constituer un outil disciplinaire déguisé.
+1. **Réponse directe**
+   - Sheldon peut stipuler une clause de mobilité désignant dès l'origine des départements précis (Calvados, Nord, Bouches-du-Rhône), à condition de **ne pas viser « tout établissement futur »** et de rester au sein de la **même société employeur**. Il lui est en revanche interdit d'utiliser la mobilité pour sanctionner une tenue vestimentaire (sauf contact clientèle ou contrainte objective de sécurité) ou de discriminer Howard à raison de son mariage ou de la grossesse de son épouse.
+
+2. **A. Validité du périmètre géographique (Caen, Lille, futur site de Marseille)**
+   - **Majeure :** la clause de mobilité doit définir précisément sa zone géographique dès la conclusion sans permettre à l'employeur d'en étendre unilatéralement le champ ([[Cass. soc., 14 octobre 2008\|Cass. soc., 14 octobre 2008]], *Emmaüs*), et ne peut prévoir de mutation vers une autre société même du même groupe ([[Cass. soc., 23 septembre 2009\|Cass. soc., 23 septembre 2009]], *Renault*).
+   - **Mineure :** Lille relève d'un établissement existant : aucun obstacle. Pour Marseille, une formulation du type « *tout établissement actuel ou futur* » serait **nulle** (pouvoir unilatéral d'extension). En revanche, Sheldon peut nommer dès l'embauche les **trois départements fixes** (`Calvados, Nord, Bouches-du-Rhône`) tout en n'activant la mutation vers Marseille que lorsque l'établissement y sera ouvert **par la même personne morale** (nullité certaine s'il s'agissait d'une filiale distincte).
+
+3. **B. Détournement de la clause (tenue vestimentaire) et non-discrimination (mariage / grossesse)**
+   - **Majeure :** la mise en œuvre d'une clause de mobilité doit être guidée par l'**intérêt de l'entreprise** et exécutée de **bonne foi** ([[Art. L. 1222-1 C. trav.\|Art. L. 1222-1 C. trav.]]). Le salarié bénéficie de sa liberté individuelle, incluant la liberté vestimentaire sauf justification objective par la tâche et proportionnalité ([[Art. L. 1121-1 C. trav.\|Art. L. 1121-1 C. trav.]], Cass. soc., 6 nov. 2001). De surcroît, aucune mesure ou clause discriminatoire ne peut reposer sur la situation de famille ou la grossesse ([[Art. L. 1132-1 C. trav.\|Art. L. 1132-1 C. trav.]]). Enfin, la mise en œuvre de la mobilité ne peut porter une atteinte disproportionnée à la **vie personnelle et familiale** ([[Cass. soc., 14 octobre 2008\|Cass. soc., 14 octobre 2008]], *Pricewaterhouse* ; [[Art. 8 Conv. EDH\|Art. 8 Conv. EDH]]).
+   - **Mineure :**
+     - *Style vestimentaire :* un contrôleur qualité en atelier n'est pas en contact avec la clientèle ; sauf impératif de sécurité au poste, éloigner Howard pour son apparence poursuivrait un intérêt personnel de Sheldon, caractériserait la **mauvaise foi** et rendrait le refus d'Howard non fautif (licenciement sans cause réelle et sérieuse).
+     - *Mariage et grossesse :* Sheldon ne peut moduler l'embauche ou la clause de mobilité selon le mariage ou la grossesse (discrimination interdite, [[Art. L. 1132-1 C. trav.\|Art. L. 1132-1 C. trav.]]) : la clause doit être identique pour tous les techniciens. Le moment venu, une mutation à Marseille (à plus de 1 000 km de Caen) face à une épouse enceinte ou de jeunes enfants sera soumise à un strict contrôle de proportionnalité ([[Cass. soc., 14 octobre 2008\|Cass. soc., 14 octobre 2008]]).
+
+4. **Clause proposée (et balance pratique)**
+   > *Article Z — Mobilité géographique :* « M. W. est rattaché à l'établissement de Caen. En fonction des nécessités de l'entreprise, il pourra être muté dans tout établissement de la société situé dans les départements suivants : Calvados, Nord et Bouches-du-Rhône. Toute mutation fera l'objet d'une notification écrite avec un délai de prévenance raisonnable de [...] semaines, tenant compte de la situation personnelle et familiale du salarié, et les frais justifiés de déménagement et d'installation seront pris en charge selon la convention collective. Toute affectation hors de ces trois départements requiert l'accord exprès du salarié. »
+   - *Avantages / limites :* permet la mobilité interne comme simple changement des conditions de travail (refus fautif si mise en œuvre régulière), mais fige le périmètre géographique, génère des frais et reste soumise au contrôle de bonne foi et de proportionnalité.
 
 ---
 
-### Exercice 10 : Cas pratique 4
-- **Catégorie :** Cas pratique – Période d'essai (Suspension du contrat pour maladie/accident et prolongation de plein droit)
+### Cas pratique n° 4 — Rajesh K. (Standardiste en arrêt maladie de 3 semaines pendant un essai d'un mois)
 
 > [!abstract] Énoncé synthétique
-> Rajesh K. a été embauché récemment comme standardiste avec une période d'essai d'un mois. Un mois et demi après son embauche, ses compétences sont jugées insuffisantes. Il a toutefois été arrêté pendant trois semaines à la suite d'un accident de voiture. Sheldon aimerait s'en séparer, mais pense que la période d'essai d'un mois est expirée et ne lui est plus d'aucun secours.
-> 
-> **Question :** La période d'essai est-elle réellement achevée ? Sheldon peut-il encore rompre le contrat sous le régime assoupli de l'essai ?
+> Recruté comme standardiste (employé) depuis 1 mois et demi avec une période d'essai d'1 mois (sans clause de renouvellement), Rajesh K. s'est révélé peu compétent puis a été en arrêt maladie pendant 3 semaines. Sheldon pense que la période d'essai est désormais expirée mais souhaite se séparer immédiatement de lui.
 
 #### Résolution
-1. **Étape 1 - Identification des hypothèses et règles applicables (Majeure) :**
-   - Finalité de l'essai : Selon l'[[Art. L. 1221-20 C. trav.\|Art. L. 1221-20 C. trav.]], la période d'essai est destinée à apprécier le travail effectif du salarié.
-   - Principe de prolongation de plein droit (Jurisprudence constante, ex. Cass. soc., 12 janvier 1993 et Cass. soc., 26 janvier 2011) : En cas de suspension du contrat de travail survenue au cours de la période d'essai (maladie, accident de trajet/travail, congés sans solde), **la période d'essai est prolongée de plein droit d'une durée rigoureusement égale à celle de l'absence du salarié**, décomptée en jours calendaires.
-2. **Étape 2 - Déroulé du calcul et argumentation appliquée (Mineure) :**
-   - *Durée contractuelle initiale :* 1 mois calendaire (soit 30 ou 31 jours, environ 4,5 semaines).
-   - *Durée de la suspension pour accident :* 3 semaines complètes (21 jours calendaires).
-   - *Calcul du terme effectif prorogé :*
-     $$\text{Terme prorogé} = \text{Durée initiale (1 mois)} + \text{Durée de l'absence (3 semaines)} \approx 7\text{,5 semaines}$$
-   - *Situation au jour où Sheldon s'interroge :*
-     - Durée écoulée depuis l'embauche : 1 mois et demi (soit 6 semaines).
-     - Comparaison mathématique :
-       $$6\text{ semaines écoulées} < 7\text{,5 semaines du terme prorogé}$$
-     - Par conséquent, la période d'essai de Rajesh **n'est pas expirée** ! Il reste encore environ 10 jours de période d'essai à courir.
-3. **Étape 3 - Résultat final et vérification :**
-   - Sheldon peut valablement mettre fin au contrat de travail au titre de la période d'essai sans avoir à engager de procédure de licenciement ni à invoquer de motif.
-   - **Point impératif de vigilance – Délai de prévenance ([[Art. L. 1221-25 C. trav.\|Art. L. 1221-25 C. trav.]]) :**
-     - Pour une présence dans l'entreprise comprise entre 1 mois et 3 mois, le délai légal de prévenance dû par l'employeur est de **2 semaines**.
-     - Selon l'article L. 1221-25 al. 2, l'exécution du délai de prévenance ne peut en aucun cas avoir pour effet de prolonger l'essai au-delà du terme prorogé.
-     - Sheldon doit notifier la rupture sans délai. Si le préavis de 2 semaines excède le terme de l'essai prorogé, l'employeur doit dispenser Rajesh de son exécution pour la période restante et lui verser une indemnité compensatrice égale aux salaires dus jusqu'au terme des deux semaines, **sans jamais le laisser travailler au-delà du terme de l'essai**.
+
+1. **Réponse directe**
+   - Sheldon n'a probablement pas perdu la possibilité de rompre l'essai : l'arrêt maladie de **3 semaines** suspend et prolonge d'autant la période d'essai initiale d'1 mois, la portant à **environ 7 semaines** (il reste donc *quelques jours* par rapport au 1 mois et demi déjà écoulé). Sheldon doit notifier **immédiatement** la rupture sur le seul terrain des **insuffisances de compétences** (jamais sur l'état de santé) et verser une indemnité compensatrice pour la fraction non exécutée du délai de prévenance de **2 semaines**.
+
+2. **Majeure — Règles et textes applicables**
+   - **Durée, absence de renouvellement implicite et suspension :** l'essai d'un employé est au plus de 2 mois, réduit valablement à 1 mois par contrat ([[Art. L. 1221-19 C. trav.\|Art. L. 1221-19 C. trav.]], [[Art. L. 1221-22 C. trav.\|Art. L. 1221-22 C. trav.]]). Faute de mention expresse de renouvellement au contrat, l'essai n'est **pas renouvelable** ([[Art. L. 1221-23 C. trav.\|Art. L. 1221-23 C. trav.]], [[Cass. soc., 8 juillet 2015\|Cass. soc., 8 juillet 2015]]). Selon la jurisprudence constante, toute suspension du contrat pendant l'essai (notamment pour arrêt maladie) en **prolonge le terme d'une durée équivalente** (calculée en jours calendaires).
+   - **Motif de rupture et interdiction des discriminations :** la rupture est libre sans procédure de licenciement, mais ne doit être ni abusive (motif étranger aux aptitudes professionnelles : [[Art. L. 1221-20 C. trav.\|Art. L. 1221-20 C. trav.]], [[Cass. soc., 15 décembre 2010\|Cass. soc., 15 décembre 2010]]) ni **discriminatoire en raison de l'état de santé** sous peine de nullité ([[Art. L. 1132-1 C. trav.\|Art. L. 1132-1 C. trav.]], [[Art. L. 1132-4 C. trav.\|Art. L. 1132-4 C. trav.]]).
+   - **Délai de prévenance ([[Art. L. 1221-25 C. trav.\|Art. L. 1221-25 C. trav.]]) :** au-delà d'un mois de présence, l'employeur respecte un délai de **2 semaines**. Ce délai **ne peut prolonger la période d'essai** : si l'échéance survient avant la fin des 2 semaines, le contrat s'arrête au terme de l'essai et l'employeur verse une indemnité compensatrice de prévenance pour les jours restants.
+
+3. **Mineure — Application en l'espèce et scénario subsidiaire**
+   - **Vérification du calendrier (précision indispensable) :** Rajesh a signé un essai d'1 mois (non renouvelable) et a été absent 3 semaines. Cumulées, la période d'essai court sur environ **7 semaines** (≈ 49 à 52 jours selon le mois), alors qu'il est présent depuis 1 mois et demi (≈ 45 à 46 jours). À condition de vérifier le décompte exact en jours calendaires sur le bulletin/planning, il reste donc **quelques jours** pour notifier la rupture aujourd'hui même.
+   - **Motif et délai de prévenance :** la rupture doit intervenir immédiatement (par courrier remis contre récépissé ou LRAR datée), fondée exclusivement sur son incapacité constatée à tenir le standard (et en réunissant des éléments objectifs d'évaluation pour écarter tout soupçon de discrimination liée à l'arrêt maladie, [[Art. L. 1132-1 C. trav.\|Art. L. 1132-1 C. trav.]]). L'ancienneté calendaire dépassant 1 mois, le délai de prévenance de **2 semaines** dépassera la fin de l'essai : Rajesh cessera de travailler à la date d'échéance de l'essai prolongé et percevra une **indemnité compensatrice** (salaires et congés payés afférents) pour les jours de prévenance non effectués ([[Art. L. 1221-25 C. trav.\|Art. L. 1221-25 C. trav.]]).
+   - **Hypothèse subsidiaire (si l'essai était déjà expiré selon le décompte exact) :** la rupture s'analyserait en un licenciement. Sheldon devrait alors engager une procédure de [[Licenciement\|Licenciement]] pour [[Insuffisance professionnelle\|Insuffisance professionnelle]] ([[Art. L. 1232-1 C. trav.\|Art. L. 1232-1 C. trav.]] et s.), avec entretien préalable et lettre motivée reposant sur une [[Cause réelle et sérieuse\|Cause réelle et sérieuse]].
 
 > [!check]- Remarques méthodologiques et pièges à éviter
-> - **Attention au dépassement du terme :** Si Sheldon laisse Rajesh exécuter son délai de prévenance au-delà du terme prorogé de l'essai, le contrat se convertit instantanément en [[CDI\|CDI]] définitif et la rupture devient un licenciement sans cause réelle et sérieuse.
+> - **Contrepartie conventionnelle :** sous l'[[Art. L. 2254-1 C. trav.\|Art. L. 2254-1 C. trav.]], ne pas confondre `L. 2251-1` et **`Art. L. 2254-1 C. trav.`** (principe de faveur entre convention collective et contrat individuel) et ne jamais inventer un pourcentage chiffré dans une clause type si le texte se borne à renvoyer au minimum conventionnel.
+> - **Précision spatiale (mobilité vs non-concurrence) :** dans le cas Howard (mobilité vers un site futur à Marseille), on **peut** nommer le département (`Bouches-du-Rhône`) dès le contrat mais on **interdit** la formule floue *« tout établissement futur »* (`Emmaüs`) et toute mutation inter-filiales (`Renault`) ; dans le cas Penny (non-concurrence), les Bouches-du-Rhône à 5-10 ans sont exclues faute d'intérêt légitime actuel.
+> - **Double sens « pendant la période d'essai » (Leonard) :** toujours traiter séparément la clause post-essai (nulle sans les 4 conditions) et l'interdiction pendant l'essai (déjà assurée gratuitement par l'obligation de loyauté, [[Art. L. 1222-1 C. trav.\|Art. L. 1222-1 C. trav.]]).

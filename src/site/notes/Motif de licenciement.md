@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/motif-de-licenciement/","ctime":"2026-11-12T14:50:54.280+01:00","mtime":"2026-11-19T19:59:01.154+01:00","dg-note-properties":{"date created":"2026-11-12, 14 50","date modified":"2026-11-19, 19 55","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Notion]]","part":null}}
+{"dg-publish":true,"permalink":"/motif-de-licenciement/","ctime":"2026-11-12T14:50:54.280+01:00","mtime":"2026-11-27T09:08:22.176+01:00","dg-note-properties":{"date created":"2026-11-12, 14 50","date modified":"2026-11-27, 9 08","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Notion]]","part":null}}
 ---
 
 

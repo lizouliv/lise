@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cass-soc-15-septembre-2010/","ctime":"2026-11-16T13:22:13.656+01:00","mtime":"2026-11-19T19:59:01.133+01:00","dg-note-properties":{"date created":"2026-11-16, 13 22","date modified":"2026-11-19, 19 55","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Arret]]","part":null}}
+{"dg-publish":true,"permalink":"/cass-soc-15-septembre-2010/","ctime":"2026-11-16T13:22:13.656+01:00","mtime":"2026-11-27T14:41:16.612+01:00","dg-note-properties":{"date created":"2026-11-16, 13 22","date modified":"2026-11-27, 14 42","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Arret]]","part":null}}
 ---
 
 
@@ -14,6 +14,8 @@
 - **Principe :** Pendant la période de congé de maternité, la salariée bénéficie d'une protection absolue.
 - **Portée :** L'employeur ne peut ni notifier un licenciement, ni engager une procédure, ni **prendre la moindre mesure préparatoire** à la rupture (comme recruter un remplaçant définitif en CDI ou modifier l'organigramme de l'entreprise).
 - **Sanction :** Un licenciement préparé pendant le congé maternité est frappé d'une nullité de plein droit pour discrimination liée à la maternité.
+
+*Source : [Légifrance](https://www.legifrance.gouv.fr/juri/id/JURITEXT000022826924)*
 
 ## Liens associés
 - [[La suspension du contrat de travail\|La suspension du contrat de travail]]

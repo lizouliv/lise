@@ -1,190 +1,205 @@
 ---
-{"dg-publish":true,"permalink":"/exos-td-1-le-contrat-de-travail/","tags":["travail","AES/S3","droit","TD"],"ctime":"2026-09-24T23:00:59.890+02:00","mtime":"2026-11-08T19:00:01.728+01:00","dg-note-properties":{"date created":"2026-09-24, 23 00","date modified":"2026-10-17, 16 40","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/TD]]","part":"[[References/1]]","tags":["travail","AES/S3","droit","TD"]}}
+{"dg-publish":true,"permalink":"/exos-td-1-le-contrat-de-travail/","tags":["travail","AES/S3","droit","TD"],"ctime":"2026-09-24T23:00:59.890+02:00","mtime":"2026-11-30T18:28:13.886+01:00","dg-note-properties":{"date created":"2026-09-24, 23 00","date modified":"2026-11-30, 18 35","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/TD]]","part":"[[References/1]]","tags":["travail","AES/S3","droit","TD"]}}
 ---
 
 
-# TRAVAUX DIRIGES DE DROIT SOCIAL
-# FICHE 1 - LE CONTRAT DE TRAVAIL
+# TD 1 : Le contrat de travail
 
-## [[Plan TD 1 - Le contrat de travail\|Plan TD 1 - Le contrat de travail]]
-### [FICHE 1 AES 2022 rv.pdf](/img/user/Attachments/FICHE%201%20AES%202022%20rv.pdf)
-## Exercices 
-- Analysez brièvement les arrêts reproduits, être en mesure de synthétiser, au regard de vos connaissances de cours :
-	- les faits
-	- la procédure
-	- exposer la question de droit
-	- et la solution apportée par la Cour de Cassation
+<iframe src="/img/user/Attachments/FICHE%201%20AES%202022%20rv.pdf" width="100%" height="900px" title="FICHE 1 AES 2022 rv.pdf" style="border:1px solid #ccc;"></iframe>
 
-- Résoudre les cas pratiques
-	- question de droit
-	- rappel des règles
-	- applications
-	- transposition au cas d'espèce
+<iframe src="/img/user/Attachments/uber.pdf" width="100%" height="900px" title="uber.pdf" style="border:1px solid #ccc;"></iframe>
 
-## Documents
-# ARRÊTS
-## <u>1/ Arrêt de la chambre sociale de la Cour de cassation du 3 juin 2009</u>
-### 1. Faits
-La société Glem (ou TF1 Productions) ont conclu un contrat avec les participants de l'émission télé-réalité *L'île de la tentation*. Intitulé le "règlement participants", ce document encadrait les conditions de tournage suivantes :
- Se déroulant du 14 au 28 mars 2003 dans un hôtel en Thaïlande, l'émission consistait à filmer quotidiennement quatre couples vivant sur une île avec des célibataires, sans gagnant ni prix.
-### 2. Procédure
-Les participants ont saisi la juridiction des Prud'hommes, afin de demander une requalification en CDI, le paiement d'éventuels rappels de salaires et d'heures supplémentaires, ainsi que des indemnités et dommages intérêts liés à des évènements présumés survenus sur le tournage.
+## Rappels de cours et repères méthodologiques
 
-La cour d'appel a accueilli leur demande et a requalifié la relation contractuelle en contrat de travail. La société TF1 Productions s'est ensuite pourvue en cassation.
-### 3. Thèses en présence
-###### Pour les participants 
-==Qualification du contrat de travail==
+- **Définition du contrat de travail ([[Cass. civ., 22 juillet 1954\|Cass. civ., 22 juillet 1954]]) :** convention par laquelle une personne s'engage à mettre son activité à la disposition d'une autre, sous la subordination de laquelle elle se place, moyennant une rémunération. C'est un contrat synallagmatique, à titre onéreux et commutatif (art. 1106 à 1108 C. civ.).
+- **Trois critères cumulatifs :** (1) une **prestation de travail** personnelle (intellectuelle, manuelle ou artistique), (2) une **rémunération** (en argent ou en nature), (3) un **lien de subordination juridique** (critère déterminant, distinct de la seule dépendance économique : [[Arrêt Bardou, Cass. civ., 6 juillet 1931\|Arrêt Bardou, Cass. civ., 6 juillet 1931]]).
+- **Définition du lien de subordination ([[Arrêt Société Générale, Cass. soc., 13 novembre 1996\|Arrêt Société Générale, Cass. soc., 13 novembre 1996]]) :** exécution d'un travail sous l'autorité d'un employeur qui a le pouvoir de **donner des ordres et des directives**, d'**en contrôler l'exécution** et de **sanctionner les manquements** de son subordonné. Le travail au sein d'un **service organisé** constitue un indice lorsque l'employeur en détermine unilatéralement les conditions d'exécution.
+- **Principe de réalité / indisponibilité ([[Arrêt Labbane, Cass. soc., 19 décembre 2000\|Arrêt Labbane, Cass. soc., 19 décembre 2000]], [[Art. 12 CPC\|Art. 12 CPC]]) :** la qualification de contrat de travail est d'ordre public ; elle dépend des **conditions de fait** d'exercice de l'activité et non de la volonté exprimée ou du nom donné à l'acte.
 
-1. Fourniture d'une prestation de travail
-	- Rémunération
- 
-2. Lien de subordination
-	1. Pouvoir de direction
-	2. Pouvoir de sanction
-	3. Pouvoir de contrôle
-		- Les juges vont observer un **faisceau d'indice**
-  
-- [[Arrêt Bardou, Cass. civ., 6 juillet 1931\|Arrêt Bardou, Cass. civ., 6 juillet 1931]]
-- [[Arrêt Société Générale, Cass. soc., 13 novembre 1996\|Arrêt Société Générale, Cass. soc., 13 novembre 1996]]
-  
-> [!info] Le contrat de travail existe indépendamment de la volonté des parties  
-> 
+| Document | Arrêt | Thème / Critère dominant | Sens de la décision |
+| :--- | :--- | :--- | :--- |
+| **Doc. 1** | [[Cass. soc., 3 juin 2009\|Cass. soc., 3 juin 2009]] (*L'Île de la tentation*) | Téléréalité, prestation de travail & subordination | Requalification en [[CDI\|CDI]] (rejet sur ce point) ; cassation partielle sur le travail dissimulé |
+| **Doc. 2** | [[Cass. 1re civ., 24 avril 2013\|Cass. 1re civ., 24 avril 2013]] (*L'Île de la tentation*) | Téléréalité vs statut d'artiste-interprète | Contrat de travail confirmé ; qualité d'artiste-interprète refusée |
+| **Doc. 3** | [[Cass. soc., 28 novembre 2018\|Cass. soc., 28 novembre 2018]] (*Take Eat Easy*) | Plateforme de livraison (géolocalisation + *strikes*) | Requalification en contrat de travail (renversement [[Art. L. 8221-6 C. trav.\|Art. L. 8221-6 C. trav.]]) |
+| **Doc. 4** | [[Cass. 2e civ., 28 novembre 2019\|Cass. 2e civ., 28 novembre 2019]] (*Transports Wendling*) | Auto-entrepreneur sans véhicule / redressement URSSAF | Présomption de non-salariat renversée (contrôle léger *« a pu déduire »*) |
+| **Doc. 5** | [[Cass. soc., 4 mars 2020\|Cass. soc., 4 mars 2020]] (*Uber I*) | Chauffeur VTC intégré à un service organisé unilatéral | Requalification en contrat de travail (tarifs, itinéraire, déconnexions) |
+| **Doc. 6** | [[Cass. soc., 9 juillet 2025\|Cass. soc., 9 juillet 2025]] (*Uber II*) | Évolution post-LOM et appréciation *in concreto* | Rejet du pourvoi du chauffeur : maintien de la qualification d'indépendant |
 
-- **[[Arrêt Labbane, Cass. soc., 19 décembre 2000\|Arrêt Labbane, Cass. soc., 19 décembre 2000]]**
-###### La société de production soutient que 
-- La tâche demandée aurait consisté uniquement pour les candidats à vivre normalement et à exprimer des sentiments, ce qui ne constitue pas une prestation de travail.
-- Les candidats auraient garanti participer au programme à des fins personnelles et non professionnelles.
-- Le document signé n'aurait été constitué que d'éléments organisationnels ainsi que de règles de bonne conduite relatives aux bonnes conditions de tournage, et non un lien de subordination juridique.
-- Le versement de 1 525 € aurait été versée dans le cadre d'une exploitation des droits à l'image, et ne substituait pas à un salaire ou comme contrepartie d'un travail.
-### 4. Question de droit
-Dans quelle mesure la signature d'un règlement de participation à un jeu de téléréalité peut-il être requalifié en contrat de travail ?
-### 5. Décision de la Cour de cassation
-La chambre sociale de la Cour de cassation rejette le pourvoi de la société de production.
+> [!tip]- Méthode : Fiche d'arrêt vs Commentaire d'arrêt ([[Méthodo td travail\|Méthodo td travail]])
+> - **Fiche d'arrêt :** 5 étapes sèches et précises — *Faits → Procédure & thèses (CA vs Pourvoi) → Problème de droit → Solution (visa, motifs, dispositif) → Portée*.
+> - **Commentaire d'arrêt :** **1/3 Introduction** (accroche, faits, procédure, problème, solution, annonce de plan) + **2/3 Corps en 2 parties / 2 sous-parties (`I. A / B` – `II. A / B`)**, en appliquant à chaque paragraphe le réflexe **Citer → Expliquer → Analyser → Critiquer**.
 
-La Cour de cassation réaffirme la règle fondamentale selon laquelle :
-> _" L'existence d'une relation de travail ne dépend ni de la volonté exprimée par les parties ni de la dénomination qu'elles ont donnée à leur convention mais des conditions de fait dans lesquelles est exercée l'activité des travailleurs. "_
+---
 
-La Haute juridiction retient l'existence d'un contrat de travail qui réunit les critères légaux :
-1. Une prestation de travail spécifique. Les participants devaient prendre part à des activités imposées et exprimer des réactions dans un lieu et pendant un temps sans rapport avec le déroulement habituel de leur vie personnelle, en vue de produire une " série télévisée " ayant une valeur économique.
-2. Un lien de subordination. L'obligation de suivre les règles du programme définies unilatéralement par le producteur, la répétition de certaines scènes, la décision des heures de réveil et de sommeil, une disponibilité permanente, avec interdiction de sortir du site et de communiquer avec l'extérieur, une menace de sanction par le renvoi en cas d'infraction.
-3. Une rémunération. La somme de 1 525 € avait été versée pour le travail exécuté et pas spécifiquement pour cession du droit à l'image.
-### 6. Portée de l'arrêt
-- La cour rappelle les principes qui encadrent le droit du travail, bien qu'appliqué dans un domaine nouveau
-  
-## <u>2/ Arrêt de la chambre sociale de la Cour de cassation du 24 avril 2013</u>
-### 1. Faits
-53 participants des saisons 2003 à 2007 de l'émission de télé-réalité _L'Île de la tentation_, produite par la société Glem (TF1 Production), ont signé un document intitulé le _" règlement participants "_. L'émission consistait à filmer quotidiennement quatre couples testant leurs sentiments pendant 12 jours sur une île exotique, sans gagnant ni prix.
-### 2. Procédure
-Les 53 participants ont saisi les Prud'hommes afin d'obtenir la requalification du _" règlement participants "_ en contrat de travail à durée indéterminée (CDI), la reconnaissance de la qualité d'artiste-interprète, ainsi que le paiement de rappels de salaires et de diverses indemnités.
+## Partie I : Fiches d'arrêt et analyse
 
-En 2011 la cour d'appel de Versailles a accueilli leur demande de requalification en contrat de travail, et a condamné la société de production, TF1 Production qui s'est ensuite pourvue en cassation.
-### 3. Thèses en présence
-###### Pour les participants
-- **La prestation de travail** : Leur activité ne relevait pas du simple déroulement de leur vie quotidienne, mais de l'exécution d'activités imposées, guidées et répétées dans un lieu et selon un rythme fixés par la production, en vue de fabriquer une émission de télévision.
-- **La rémunération** : La somme de 1 525 € perçue constituait la contrepartie financière du travail accompli et non un simple dédommagement pour l'exploitation de leur droit à l'image.
-- **Le lien de subordination juridique** : Ils étaient soumis à l'autorité directe du producteur, qui leur imposait un règlement unilatéral, des horaires stricts (réveil, sommeil), une obligation de disponibilité permanente avec interdiction de sortir ou de communiquer avec l'extérieur, le tout sous la menace de sanctions (renvoi du tournage).
-- **Le principe de réalité, [[Arrêt Labbane, Cass. soc., 19 décembre 2000\|Arrêt Labbane, Cass. soc., 19 décembre 2000]]** : Peu importait l'intitulé du document signé (_" règlement participants "_) ou le caractère ludique affiché de l'émission, seules les conditions effectives d'exercice de l'activité devaient déterminer la qualification du contrat.
-###### La société de production soutient que 
-- Les participants aurait accepté de se laisser filmer lors d'activités, sans accomplir de performance particulière, de sorte que ces tâches ne pourraient constituer une prestation de travail, peu importe qu'elles puissent avoir  _" pour finalité la production d'un bien ayant une valeur économique "_. 
-- Les candidats auraient garanti participer au programme *" à des fins personnelles et non à des fins professionnelles "*, la rémunération aurait quant à elle été considérée pour une future cession d'exploitation de droits à l'image.
-### 4. Question de droit
-La participation à une émission de télé-réalité encadrée par des consignes strictes, des horaires imposés et la confiscation d'effets personnels, constitue-t-elle une prestation de travail exécutée sous un lien de subordination juridique, ayant pour finalité la production d'un bien à valeur économique ?
-### 5. Décision de la Cour de cassation
-La chambre sociale de la Cour de cassation rejette le pourvoi de la société de production.
+### Document 1 — [[Cass. soc., 3 juin 2009\|Cass. soc., 3 juin 2009]] (*L'Île de la tentation*, saison 2003)
 
-La Cour de cassation réaffirme la règle fondamentale selon laquelle :
-_" L'existence d'une relation de travail ne dépend ni de la volonté exprimée par les parties ni de la dénomination qu'elles ont donnée à leur convention mais des conditions de fait dans lesquelles est exercée l'activité des travailleurs "_.
+- **Référence :** Cass. soc., 3 juin 2009, pourvois joints n° 08-40.981 à 08-40.983 et 08-41.712 à 08-41.714 (Publié au bulletin).
+- **Faits :** Trois participants à la saison 2003 de l'émission *L'Île de la tentation* (tournée 12 jours en Thaïlande et produite par la société Glem pour TF1) signent un acte intitulé « règlement participants » pour « tester leurs sentiments réciproques » sans gagnant ni prix. À l'issue du tournage, ils saisissent le [[Conseil de Prud'hommes\|Conseil de Prud'hommes]] afin d'obtenir la requalification de cet acte en [[CDI\|CDI]], des rappels d'heures supplémentaires et diverses indemnités de rupture et pour travail dissimulé.
+- **Procédure et thèses en présence :**
+  - *Cour d'appel de Paris (12 févr. 2008) :* accueille la requalification en contrat de travail, alloue des rappels de salaire, des dommages-intérêts pour rupture abusive et 16 012,08 € pour travail dissimulé (tout en écartant le préavis faute d'ancienneté de 6 mois ou d'usage prouvé).
+  - *Pourvoi de la société Glem (4 moyens) :* soutient notamment qu'aucune prestation de travail n'existe (simple divertissement dans la vie privée à but personnel, absence de rôle d'acteur), qu'aucun lien de subordination n'est établi (contraintes inhérentes à la vie collective, dénaturation d'un prétendu « pouvoir de mise en garde » et d'une clause pénale de confidentialité de 15 000 €), que la prise en charge des frais et le forfait de 1 525 € rémunèrent une cession d'image post-tournage et non du travail, et enfin (4e moyen) que l'intention de travail dissimulé fait défaut.
+  - *Pourvoi incident des participants :* conteste le plafonnement de l'indemnité de travail dissimulé et le rejet de l'indemnité de préavis au visa de la [[Convention n° 158 de l'OIT\|Convention n° 158 de l'OIT]].
+- **Question de droit :** La participation à une émission de téléréalité encadrée par un règlement contractuel caractérise-t-elle un contrat de travail ? La seule qualification erronée d'un contrat suffit-elle à établir un travail dissimulé ?
+- **Solution de la Cour :**
+  1. **Contrat de travail confirmé (rejet des moyens 1 à 3) :** au visa du principe d'indisponibilité des qualifications ([[Arrêt Labbane, Cass. soc., 19 décembre 2000\|Arrêt Labbane, Cass. soc., 19 décembre 2000]], [[Art. 12 CPC\|Art. 12 CPC]]), la Cour relève une prestation de travail produisant un bien à valeur économique (une « série télévisée » : activités et interviews dirigées, scènes répétées, lieu et horaires contraints sans rapport avec la vie personnelle), un lien de subordination (heures de réveil/sommeil fixées, site clos, interdiction de communiquer, sanction par le renvoi — abstraction faite des motifs surabondants relatifs à la clause pénale de 15 000 €) et une rémunération (1 525 € ayant pour cause le travail exécuté). Le pourvoi des participants sur le préavis est également rejeté (ancienneté < 6 mois conforme à l'OIT).
+  2. **Travail dissimulé censuré (cassation partielle sur le 4e moyen de Glem) :** au visa de l'art. 455 CPC, le **caractère intentionnel** du travail dissimulé ne peut se déduire du seul recours à une qualification contractuelle inappropriée.
+- **Portée et analyse :** Arrêt fondateur étendant la requalification hors du champ professionnel classique dès lors que les 3 critères sont réunis. Jurisprudence confirmée par [[Cass. soc., 25 juin 2013\|Cass. soc., 25 juin 2013]] (*Mister France*, excluant le quasi-contrat de jeu) et [[Cass. 1re civ., 24 avril 2013\|Cass. 1re civ., 24 avril 2013]].
+  - *Vigilance méthodologique :* de nombreux extraits de TD ne reproduisent que les moyens relatifs au contrat de travail (qui font l'objet d'un rejet), mais l'arrêt complet prononce une **cassation partielle** sur le travail dissimulé ([[Art. L. 8223-1 C. trav.\|Art. L. 8223-1 C. trav.]]).
 
-La Haute juridiction retient l'existence d'un contrat de travail réunissant les critères légaux :
-- Une prestation de travail ayant une finalité économique. La prestation consistait à prendre part à des activités imposées et exprimer des réactions attendues dans le but de produire une _" série télévisée "_, caractérisant la _"production d'un bien ayant une valeur économique "_ du simple enregistrement de la vie quotidienne.
-- Un lien de subordination et de dépendance. L'existence d'une _" bible "_ prévoyant le déroulement des journées, des mises en scène répétées, des interviews dirigées, des horaires imposés allant _" jusqu'à vingt heures par jour "_, l'obligation de porter des vêtements choisis par la production, l'impossibilité de vaquer à ses occupations, la mise en place de sanctions financières, ainsi que le retrait des passeports et des téléphones portables durant le séjour à l'étranger.
-- Une rémunération. La somme de 1 525 € avait pour cause le travail exécuté.
-  
-## <u>3/ Arrêt de la chambre sociale de la Cour de cassation du 28 novembre 2018</u>
-### 1. Faits
-Un travailleur s'est inscrit en tant qu'auto-entrepreneur pour exercer l'activité de **livreur à vélo** et a conclu un contrat de prestation de services avec la société *Take Eat Easy* (plateforme numérique mettant en relation restaurateurs, clients et coursiers).
-### 2. Procédure et thèses en présence
-- **Procédure** :
-  - Le coursier saisit le Conseil de Prud'hommes (CPH) pour demander la requalification de sa relation contractuelle en contrat de travail à durée indéterminée (CDI).
-  - Le CPH se déclare incompétent au profit du tribunal de commerce.
-  - Le coursier forme un **contredit** (*recours sur une question de compétence*) devant la Cour d'appel de Paris.
+---
 
-- **Thèse de la Cour d'appel** :
-  - La cour d'appel rejette le contredit et écarte le contrat de travail au motif que le coursier disposait d'une **liberté totale de choisir ses jours, ses horaires de travail** ("shifts") ou de ne pas travailler. Selon elle, le système de pénalités (*strikes*) ne suffisait pas à caractériser la subordination.
+### Document 2 — [[Cass. 1re civ., 24 avril 2013\|Cass. 1re civ., 24 avril 2013]] (*L'Île de la tentation*, saisons 2003-2007)
 
-- **Thèse du coursier (Pourvoi)** :
-  - Le coursier soutient qu'il effectuait sa prestation au sein d'un service géré par la plateforme, moyennant rémunération, et sous un lien de subordination caractérisé par un contrôle constant et un pouvoir disciplinaire.
-### 3. Question de droit
-Dans quelle mesure la mise en relation entre une plateforme et un travailleur indépendant peut-elle être qualifiée en contrat de travail ?
-### 4. Décision de la Cour de cassation
-La chambre sociale de la Cour de cassation **casse et annule** l'arrêt de la cour d'appel.
+> [!warning] Vigilance sur la juridiction
+> La fiche PDF mentionne à tort « Chambre sociale » : l'arrêt `n° 11-19.091` émane de la **Première chambre civile** (car le litige portait aussi sur les droits de propriété intellectuelle d'artiste-interprète).
 
-- **Motifs de la décision** :
-  - **Principe de réalité** : L'existence d'un contrat de travail dépend des conditions de fait d'exercice de l'activité.
-  - **Définition du lien de subordination** (*Cass. soc., 13 nov. 1996, Société Générale*) : Exercice d'un travail sous l'autorité d'un employeur qui a le pouvoir de donner des ordres/directives, d'en contrôler l'exécution et de sanctionner les manquements.
-  - **Constatations matérielles** :
-    1. **Pouvoir de contrôle** : L'application était dotée d'un **système de géolocalisation en temps réel** permettant le suivi du coursier et la comptabilisation des kilomètres.
-    2. **Pouvoir de sanction** : La société disposait d'un barème de sanctions disciplinaires (*strikes*) débouchant sur la désactivation du compte.
+- **Référence :** Cass. 1re civ., 24 avril 2013, n° 11-19.091 (53 pourvois joints, Publié au bulletin).
+- **Faits :** Cinquante-trois participants des saisons 2003 à 2007 de *L'Île de la tentation* (société Glem devenue TF1 Production) demandent devant le juge prud'homal la requalification du « règlement participants » en [[CDI\|CDI]] ainsi que la reconnaissance du statut d'**artiste-interprète**.
+- **Procédure et thèses en présence :**
+  - *Cour d'appel de Versailles (5 avril 2011) :* requalifie la relation en contrat de travail (rappels de salaire et indemnités de rupture), mais refuse la qualité d'artiste-interprète.
+  - *Pourvoi principal des participants :* revendiquent le statut d'artiste-interprète (art. L. 212-1 CPI) en invoquant l'existence d'une « bible », de scènes répétées et d'une improvisation guidée.
+  - *Pourvoi incident de TF1 Production :* conteste l'existence d'une prestation de travail et invoque l'absence de but professionnel déclaré par les candidats.
+- **Questions de droit :**
+  1. La participation filmée à une émission de téléréalité sous directives de la production constitue-t-elle un contrat de travail malgré la dénégation contractuelle des parties ?
+  2. Les candidats accomplissant cette prestation ont-ils la qualité d'artiste-interprète ?
+- **Solution de la Cour (double rejet) :**
+  - **Sur le contrat de travail :** confirmation intégrale de [[Cass. soc., 3 juin 2009\|Cass. soc., 3 juin 2009]] — la volonté déclarée est inopérante ; la « bible », les horaires pouvant aller jusqu'à 20 heures par jour, le choix imposé des vêtements, le retrait des passeports et téléphones, la finalité économique (« série télévisée ») et le versement de 1 525 € établissent le contrat de travail.
+  - **Sur l'artiste-interprète :** rejet — les participants n'avaient aucun rôle à jouer ni aucun texte à dire ; il leur était seulement demandé « d'être eux-mêmes et d'exprimer leurs réactions ». Le caractère artificiel des situations ne suffit pas à caractériser l'interprétation d'une œuvre.
+- **Portée :** Convergence inter-chambres (1re civ. et Soc.) sur la définition du contrat de travail et clarification d'une frontière nette entre **salarié de droit commun** et **artiste-interprète**.
 
-- **Apport de l'arrêt** :
-  C'est le **premier arrêt fondateur** requalifiant un livreur de plateforme en salarié. Il pose la règle selon laquelle la **liberté d'organisation des horaires ne suffit pas à écarter le contrat de travail** dès lors que l'entreprise exerce un contrôle effectif (géolocalisation) et un pouvoir disciplinaire pendant l'exécution de la prestation.
+---
 
-## <u>4/ Arrêt de la 2e chambre civile de la Cour de cassation du 28 novembre 2019</u>
-- correction pdf
+### Document 3 — [[Cass. soc., 28 novembre 2018\|Cass. soc., 28 novembre 2018]] (*Take Eat Easy*, n° 17-20.079)
 
-## <u>5/ Arrêt de la chambre sociale de la Cour de cassation du 4 mars 2020</u>
-- correction pdf
+- **Contexte légal :** intervenu après la loi n° 2016-1088 du 8 août 2016 ayant créé une responsabilité sociale des plateformes sans poser de statut salarié automatique ([[Art. L. 7341-1 C. trav.\|Art. L. 7341-1 C. trav.]]).
+- **Faits :** Un coursier à vélo, inscrit comme auto-entrepreneur, conclut un contrat de prestation de services avec la société Take Eat Easy pour livrer des repas via une application numérique. Après la liquidation de la société, il saisit le [[Conseil de Prud'hommes\|Conseil de Prud'hommes]] pour obtenir la requalification en contrat de travail.
+- **Procédure :** Le CPH puis la cour d'appel de Paris (20 avril 2017, rejetant le contredit de compétence) retiennent l'absence de lien de subordination au motif que le livreur restait libre de choisir ses créneaux horaires (*shifts*) sans exclusivité ni obligation minimale de connexion. Le coursier forme un pourvoi.
+- **Question de droit :** La liberté pour un travailleur de plateforme de choisir ses horaires de connexion exclut-elle la caractérisation d'un lien de subordination juridique pendant l'exécution de la prestation ?
+- **Solution de la Cour :** **Cassation** au visa de l'[[Art. L. 8221-6 C. trav.\|Art. L. 8221-6 C. trav.]]
+  - Rappel du principe de réalité ([[Arrêt Labbane, Cass. soc., 19 décembre 2000\|Arrêt Labbane, Cass. soc., 19 décembre 2000]]) et des 3 composantes de la subordination ([[Arrêt Société Générale, Cass. soc., 13 novembre 1996\|Arrêt Société Générale, Cass. soc., 13 novembre 1996]]).
+  - La Cour constate deux indices décisifs tirés des conditions concrètes d'exécution : (1) un système de **géolocalisation permettant le suivi en temps réel** et le décompte des kilomètres parcourus (**pouvoir de contrôle**), (2) un système de pénalités par ***strikes*** gradués (perte de bonus, convocation, désactivation du compte) en cas de retard ou de refus (**pouvoir de sanction**).
+- **Portée :** Premier arrêt de la [[Cour de cassation\|Cour de cassation]] requalifiant un travailleur de plateforme en salarié. Le fait de pouvoir refuser de travailler en amont (liberté des créneaux) est neutralisé dès lors qu'une subordination s'exerce **pendant l'exécution de la prestation**.
 
-# CAS PRATIQUES
+---
 
-## <u>Cas n°1 (Requalification & Subordination)</u>
+### Document 4 — [[Cass. 2e civ., 28 novembre 2019\|Cass. 2e civ., 28 novembre 2019]] (*Transports Wendling*, n° 18-15.333 et 18-15.348)
 
-### 1. Faits et Procédure
-- **Faits** : Jack B., immatriculé au Registre du Commerce et des Sociétés (RCS), a conclu un contrat d'entreprise avec David P. pour assurer la protection exclusive de sa famille. David P. décide du jour au lendemain d'évincer Jack B. sans formalisme ni motif.
-### 2. Problèmes de droit
-- Un contrat d'entreprise effectué par un prestataire immatriculé au RCS peut-il être requalifié en CDI et ainsi se prévaloir des règles relatives au licenciement ? 
-- Le cas échéant, quelle juridiction va être compétente ?
-### 3. Majeure (Règles de droit & Jurisprudence)
-#### A. Principe de réalité, présomption de non-salariat et son renversement
-- **Principe de réalité** (*Arrêt Labbane, Cass. soc., 19 décembre 2000* ; *Cass. soc., 3 juin 2009*) :
-  > *" L'existence d'une relation de travail ne dépend ni de la volonté exprimée par les parties ni de la dénomination qu'elles ont donnée à leur convention mais des conditions de fait dans lesquelles est exercée l'activité des travailleurs. "*
-- **Présomption légale (Art. L. 8221-6 du Code du travail)** : Les personnes immatriculées au RCS sont présumées ne pas être liées par un contrat de travail avec leur donneur d'ordre.
-- **Renversement** : Cette présomption simple est détruite s'il est établi que le travailleur fournit ses prestations sous un **lien de subordination juridique permanente** (*Cass. 2e civ., 28 nov. 2019, Transports Wendling* ; *Cass. soc., 4 mars 2020, Uber*).
-#### B - La qualification du contrat de travail
-- **Définition** : Le contrat de travail est la convention par laquelle une personne s'engage à travailler pour le compte d'une autre, sous sa subordination, moyennant une rémunération (*Cass. civ., 22 juillet 1954*).Il réunit trois critères: 
-	- 1. la prestation de travail 
-	- 2. la rémunération 
-	- 3. le lien de **subordination**.
-#### C. Le lien de subordination juridique
-- **Définition jurisprudentielle (*Arrêt Société Générale, Cass. soc., 13 novembre 1996*)** :
-  > *" Le lien de subordination est caractérisé par l'exécution d'un travail sous l'autorité d'un employeur qui a le pouvoir de donner des ordres et des directives, d'en contrôler l'exécution et de sanctionner les manquements de son subordonné. "*
-- **Distinction** : La seule dépendance économique ne suffit pas à caractériser le contrat de travail (*Cass. civ., 6 juillet 1931, Bardou*).
-#### D. Conséquences de la requalification
-- **Présomption de temps plein** : En l'absence d'écrit mentionnant la durée du travail, le CDI est légalement présumé exécuté à **temps complet** (35h/semaine).
-- **Licenciement abusif** : La rupture unilatérale du contrat par l'employeur sans entretien préalable ni lettre motivée constitue un **licenciement verbal**, nécessairement dépourvu de cause réelle et sérieuse.
-- **Juridiction compétente** : Le **Conseil de Prud'hommes** est exclusivement compétent (*Art. L. 1411-1 C. trav.*).
-- **Travail dissimulé** : L'omission intentionnelle des déclarations sociales ou de la délivrance de bulletins de paie ouvre droit à une indemnité forfaitaire égale à **6 mois de salaire** (*Art. L. 8223-1 C. trav.*).
-### 4. Mineure (Application aux faits)
-1. **Sur les trois critères du contrat de travail** :
-   - **Prestation de travail** : Jack B. accomplit une prestation personnelle, continue et effective de protection physique rapprochée.
-   - **Rémunération** : Il perçoit 1 400 € par mois ainsi qu'un avantage en nature (logement sur place 24h/24).
-   - **Lien de subordination (Faisceau d'indices)** :
-     - *Pouvoir de direction* : Ordres quotidiens transmis par le secrétaire particulier, fiches d'horaires imposées chaque semaine, clause d'exclusivité.
-     - *Pouvoir de contrôle et contraintes* : Interdiction de s'absenter sans autorisation préalable.
-     - *Fourniture des moyens d'exploitation* : Les armes et équipements professionnels sont entièrement fournis par l'armurier de David P. Jack B. n'investit aucun matériel personnel et ne dispose d'aucune autonomie organisationnelle.
-2. **Sur le renversement de la présomption** :
-   - Les conditions réelles d'exercice établissent une subordination juridique permanente, ce qui **renverse la présomption de non-salariat** de l'article L. 8221-6 du Code du travail.
-3. **Sur la rupture du contrat** :
-   - L'éviction soudaine et verbale de Jack B. constitue un **licenciement sans cause réelle et sérieuse**.
-### 5. Conclusion & Demandes devant la juridiction
-- **Requalification** : La relation contractuelle entre Jack B. et David P. **est requalifiée en CDI à temps complet**.
-- **Juridiction** : Jack B. doit porter son action devant le **Conseil de Prud'hommes**.
-- **Prétentions de Jack B.** :
-  1. Requalification du contrat d'entreprise en **CDI à temps complet**.
-  2. Rappel de salaires sur la base du SMIC ou du minimum conventionnel à temps plein.
-  3. Indemnité compensatrice de préavis et indemnité légale de licenciement.
-  4. Dommages-intérêts pour **licenciement sans cause réelle et sérieuse**.
-  5. Indemnité forfaitaire de 6 mois de salaire pour **travail dissimulé** (*Art. L. 8223-1C. trav.*).
+- **Faits :** À la suite d'un contrôle portant sur les années 2007 à 2009, l'URSSAF d'Alsace notifie à la société Transports Wendling un redressement de cotisations sociales (88 089 €) pour travail dissimulé, concernant M. F., immatriculé au RCS sous le statut d'auto-entrepreneur (« sciage et rabotage de bois, chauffeur poids lourds sans véhicule »).
+- **Procédure :** La cour d'appel de Colmar (22 févr. 2018) valide le redressement. La société forme un pourvoi en soutenant que les juges du fond ont violé le principe du contradictoire (art. 455 CPC, art. 6 Conv. EDH) en ne se fondant que sur les déclarations du chauffeur et violé les articles L. 8221-5 et [[Art. L. 8221-6 C. trav.\|Art. L. 8221-6 C. trav.]] faute de caractériser la subordination.
+- **Question de droit :** Comment se renverse la présomption de non-salariat bénéficiant à un auto-entrepreneur immatriculé dans le cadre d'un redressement URSSAF ?
+- **Solution de la Cour :** **Rejet.**
+  - La présomption légale de non-salariat de l'[[Art. L. 8221-6 C. trav.\|Art. L. 8221-6 C. trav.]], applicable aux auto-entrepreneurs, est une **présomption simple** qui tombe dès qu'est établi un lien de subordination juridique permanente.
+  - Les juges du fond ont souverainement relevé que le chauffeur utilisait les véhicules de la société (qui assurait l'entretien et le carburant), circulait sous sa licence communautaire, se présentait sur les chantiers comme membre de l'entreprise, lui remettait ses disques chronotachygraphes et ne disposait d'aucune indépendance sur les tâches à effectuer et les dates d'intervention. La cour d'appel « a exactement déduit » l'existence d'un lien de subordination et validé la réintégration des sommes dans l'assiette des cotisations.
+- **Portée et analyse :**
+  - **Alignement inter-chambres :** la Deuxième chambre civile (contentieux de la sécurité sociale) applique exactement le même faisceau d'indices que la Chambre sociale en droit du travail.
+  - **Intensité du contrôle :** contrôle léger sur l'appréciation souveraine des faits par les juges du fond — à mettre directement en miroir avec [[Cass. soc., 9 juillet 2025\|Cass. soc., 9 juillet 2025]] (*Uber II*), qui utilise le même contrôle léger en sens inverse.
 
-## <u>Cas n°2</u>
-- correction pdf
+---
+
+### Document 5 — [[Cass. soc., 4 mars 2020\|Cass. soc., 4 mars 2020]] (*Uber I*, n° 19-13.316)
+
+- **Faits :** Un chauffeur VTC immatriculé comme indépendant conclut un contrat de partenariat avec la société Uber BV. Après la désactivation définitive de son compte, il saisit le [[Conseil de Prud'hommes\|Conseil de Prud'hommes]] pour obtenir la requalification en contrat de travail.
+- **Procédure :** Le CPH se déclare incompétent au profit du tribunal de commerce. La cour d'appel de Paris (10 janv. 2019) infirme le jugement, requalifie la relation en contrat de travail et renvoie l'affaire devant le CPH. Les sociétés Uber forment un pourvoi en soutenant que le chauffeur choisissait librement ses horaires, son véhicule et pouvait refuser des courses sans contrainte disciplinaire.
+- **Question de droit :** L'intégration d'un chauffeur VTC immatriculé dans le service organisé par une plateforme numérique permet-elle de renverser la présomption de non-salariat de l'[[Art. L. 8221-6 C. trav.\|Art. L. 8221-6 C. trav.]] ?
+- **Solution de la Cour :** **Rejet.**
+  - **Rappel de principe :** le statut d'indépendant inscrit au répertoire des métiers ou au RCS n'institue qu'une présomption simple ; le travail au sein d'un **service organisé** caractérise le lien de subordination lorsque l'employeur en **détermine unilatéralement les conditions d'exécution** ([[Arrêt Société Générale, Cass. soc., 13 novembre 1996\|Arrêt Société Générale, Cass. soc., 13 novembre 1996]]).
+  - **Qualification *in concreto* de la CA approuvée :** (1) aucune clientèle propre ni fixation libre des tarifs (algorithmes prédictifs), (2) **pouvoir de direction et de contrôle** (itinéraire prédéfini avec ajustements tarifaires en cas d'« itinéraire inefficace », destination souvent inconnue dans le délai de 8 secondes, géolocalisation, message « Êtes-vous encore là ? »), (3) **pouvoir de sanction** (déconnexion temporaire après trois refus, taux d'annulation plafonné, désactivation définitive sur signalements).
+- **Portée :** Arrêt emblématique de l'intégration dans un **service organisé** unilatéralement par l'algorithme, rendant fictif le statut d'indépendant et ouvrant la compétence prud'homale ([[Art. L. 1411-1 C. trav.\|Art. L. 1411-1 C. trav.]]).
+
+---
+
+### Document 6 — [[Cass. soc., 9 juillet 2025\|Cass. soc., 9 juillet 2025]] (*Uber II*, n° Z 24-13.504)
+
+- **Faits et procédure :** Un chauffeur VTC sous contrat de partenariat avec Uber BV saisit le [[Conseil de Prud'hommes\|Conseil de Prud'hommes]] en requalification de son contrat en contrat de travail. La cour d'appel de Paris (14 déc. 2023) juge le CPH incompétent au profit du tribunal de commerce, en constatant que le fonctionnement de l'application a évolué depuis la loi LOM du 24 décembre 2019 (changements de juillet 2020) et l'[[Art. L. 1326-2 C. transp.\|Art. L. 1326-2 C. transp.]] Le chauffeur forme un pourvoi en 4 branches (invoquant notamment la géolocalisation permanente, la fixation du prix, la note de 4,5/5, l'absence de nécessité d'une disponibilité permanente, la focalisation sur les libertés hors connexion et la violation de [[Arrêt Labbane, Cass. soc., 19 décembre 2000\|Arrêt Labbane, Cass. soc., 19 décembre 2000]]).
+- **Question de droit :** L'intégration d'un chauffeur VTC dans le service d'une plateforme numérique suffit-elle à renverser la présomption de non-salariat lorsque les conditions concrètes d'exercice postérieures à la loi LOM lui garantissent transparence et liberté de refus ?
+- **Solution de la Cour :** **Rejet.**
+  - Rappel strictement constant des règles : présomption simple de l'[[Art. L. 8221-6 C. trav.\|Art. L. 8221-6 C. trav.]], définition du lien de subordination de l'[[Arrêt Société Générale, Cass. soc., 13 novembre 1996\|Arrêt Société Générale, Cass. soc., 13 novembre 1996]], et indice du service organisé uniquement si l'employeur en détermine unilatéralement les conditions.
+  - Contrôle léger (*« a pu déduire »*) validant les constatations de la CA Paris sur l'absence des trois pouvoirs :
+    - *Direction :* pas de non-concurrence ni d'exclusivité, délai de **15 secondes** avec affichage préalable de la destination et du prix minimal net, libre choix de l'itinéraire, clientèle propre (*« chauffeur favori »*).
+    - *Contrôle :* aucune permanence de connexion imposée ; fixation des prix encadrée par les [[Art. L. 7341-1 C. trav.\|art. L. 7341-1 et s. C. trav.]] et ajustements tarifaires uniquement à la hausse.
+    - *Sanction :* simple reconnexion immédiate en un clic après trois refus (aucune rupture interdite par l'[[Art. L. 1326-2 C. transp.\|Art. L. 1326-2 C. transp.]]).
+- **Analyse et critique (mise en perspective 2020 vs 2025) :**
+  - *Absence de revirement :* les principes restent identiques à *Take Eat Easy* (2018) et *Uber I* (2020) ; ce sont les **faits constatés** (modifications contractuelles et logicielles d'Uber depuis 2020) et la charge de la preuve pesant sur le chauffeur qui expliquent la divergence de résultat. Voir le tableau comparatif complet dans [[Exos TD 6 - Travailleurs des plateformes et lien de subordination\|Exos TD 6 - Travailleurs des plateformes et lien de subordination]].
+  - *Critique positive :* respecte la lettre de l'[[Art. L. 8221-6 C. trav.\|Art. L. 8221-6 C. trav.]] (présomption légale au bénéfice du donneur d'ordre tant que la subordination n'est pas prouvée) et l'appréciation *in concreto*.
+  - *Critique négative :* (1) tension avec *Uber I* (la CA s'appuie sur l'absence de connexion permanente alors que la Cour juge la 2e branche simplement « inopérante »), (2) plusieurs indices soulevés par la 1re branche (géolocalisation permanente, seuil de note 4,5/5, interdiction de contacter les passagers hors course) ne sont pas discutés, (3) les garanties légales ([[Art. L. 7341-1 C. trav.\|Art. L. 7341-1 C. trav.]], [[Art. L. 1326-2 C. transp.\|Art. L. 1326-2 C. transp.]]) destinées à protéger les travailleurs servent paradoxalement à neutraliser la requalification.
+  - *Prospective européenne :* la **Directive (UE) 2024/2831** du 23 octobre 2024 (à transposer au plus tard le **2 décembre 2026**) inverse la logique probatoire en instituant une présomption légale de relation salariée dès que des faits de contrôle et de direction sont établis.
+
+---
+
+## Partie II : Cas pratiques
+
+### Cas pratique n° 1 — Jack B. (Contrat d'entreprise vs salariat dissimulé)
+
+> [!abstract] Énoncé synthétique
+> Jack B., immatriculé au RCS comme travailleur indépendant, a conclu plusieurs années auparavant un « contrat d'entreprise » avec David P. pour assurer à titre exclusif sa protection et celle de sa famille. Il perçoit 1 400 € par mois, est logé sur place, suit chaque semaine des plannings et ordres transmis par le collaborateur/secrétaire de David, doit demander l'autorisation de s'absenter et utilise les armes et équipements fournis chaque mois par David. David souhaite aujourd'hui se séparer brutalement de lui sans formalité. Jack demande s'il peut invoquer la procédure de licenciement et devant quelle juridiction agir.
+
+#### Résolution
+
+1. **Réponse directe et questions posées**
+   - **Réponse directe :** Oui. Malgré le contrat d'entreprise et l'immatriculation au RCS, les conditions réelles d'exécution établissent un **lien de subordination juridique permanente** qui renverse la présomption de non-salariat. Jack peut saisir le **Conseil de prud'hommes** pour faire requalifier la relation en [[CDI\|CDI]] et contester la rupture.
+   - *Question en fait :* Jack B. peut-il se prévaloir de la procédure de licenciement protectrice des salariés, et quelle juridiction doit-il saisir ?
+   - *Question en droit :* Un prestataire immatriculé au RCS et lié par un « contrat d'entreprise » peut-il obtenir la requalification de sa relation en contrat de travail afin de bénéficier du droit du licenciement, et devant quelle juridiction ?
+
+2. **Majeure — Règles de droit et textes applicables**
+   - **Indisponibilité / principe de réalité ([[Arrêt Labbane, Cass. soc., 19 décembre 2000\|Arrêt Labbane, Cass. soc., 19 décembre 2000]], [[Art. 12 CPC\|Art. 12 CPC]]) :** l'existence d'une relation de travail ne dépend ni de la volonté exprimée par les parties ni de la dénomination de leur contrat, mais uniquement des conditions de fait dans lesquelles l'activité est exercée.
+   - **Présomption simple de non-salariat et son renversement ([[Art. L. 8221-6 C. trav.\|Art. L. 8221-6 C. trav.]]) :**
+     > « **I.-** Sont présumés ne pas être liés avec le donneur d'ordre par un contrat de travail dans l'exécution de l'activité donnant lieu à immatriculation ou inscription : 1° Les personnes physiques immatriculées au registre du commerce et des sociétés, au registre national des entreprises [...] ou auprès des [URSSAF] [...]. **II.-** L'existence d'un contrat de travail peut toutefois être établie lorsque les personnes mentionnées au I fournissent directement ou par une personne interposée des prestations à un donneur d'ordre dans des conditions qui les placent dans un **lien de subordination juridique permanente** à l'égard de celui-ci. »
+   - **Critères cumulatifs du contrat de travail ([[Cass. civ., 22 juillet 1954\|Cass. civ., 22 juillet 1954]], [[Arrêt Société Générale, Cass. soc., 13 novembre 1996\|Arrêt Société Générale, Cass. soc., 13 novembre 1996]], [[Arrêt Bardou, Cass. civ., 6 juillet 1931\|Arrêt Bardou, Cass. civ., 6 juillet 1931]]) :**
+     1. Une *prestation de travail* personnelle de toute nature ;
+     2. Une *rémunération* (en argent ou en nature) en contrepartie ;
+     3. Un *lien de subordination juridique*, caractérisé par l'exécution d'un travail sous l'autorité d'un employeur doté du pouvoir de donner des ordres et directives, d'en contrôler l'exécution et d'en sanctionner les manquements (à distinguer de la seule dépendance économique ; l'intégration dans un **service organisé** unilatéralement en est un indice fort).
+   - **Régime de la rupture et compétence juridictionnelle :**
+     - Tout [[CDI\|CDI]] ne peut être rompu à l'initiative de l'employeur que selon les règles du [[Licenciement\|Licenciement]] prévues aux [[Art. L. 1231-1 C. trav.\|art. L. 1231-1 et s.]] et [[Art. L. 1232-1 C. trav.\|L. 1232-1 et s.]] ([[Cause réelle et sérieuse\|Cause réelle et sérieuse]], entretien préalable, lettre motivée), ouvrant droit à réparation à défaut ([[Art. L. 1235-2 C. trav.\|Art. L. 1235-2 C. trav.]], [[Art. L. 1235-3 C. trav.\|Art. L. 1235-3 C. trav.]]).
+     - En l'absence d'écrit fixant une durée inférieure, le contrat est présumé à **temps complet** ([[Art. L. 3123-6 C. trav.\|Art. L. 3123-6 C. trav.]], [[Cass. soc., 11 mai 2016\|Cass. soc., 11 mai 2016]]).
+     - Le [[Conseil de Prud'hommes\|Conseil de Prud'hommes]] est exclusivement compétent pour trancher les litiges nés d'un contrat de travail ([[Art. L. 1411-1 C. trav.\|Art. L. 1411-1 C. trav.]]).
+     - *Travail dissimulé ([[Art. L. 8221-6 C. trav.\|Art. L. 8221-6 C. trav.]] II, [[Art. L. 8223-1 C. trav.\|Art. L. 8223-1 C. trav.]]) :* en cas de rupture et si l'intention de dissimuler l'emploi est prouvée ([[Cass. soc., 3 juin 2009\|Cass. soc., 3 juin 2009]]), le salarié peut prétendre à une indemnité forfaitaire de **6 mois de salaire**.
+
+3. **Mineure — Application en l'espèce et conclusion**
+   - **Neutralisation du contrat d'entreprise et de l'immatriculation :** en vertu de l'[[Arrêt Labbane, Cass. soc., 19 décembre 2000\|arrêt Labbane]], la qualification de « contrat d'entreprise » est inopposable au juge. Immatriculé au RCS, Jack bénéficie en principe de la présomption de non-salariat ([[Art. L. 8221-6 C. trav.\|Art. L. 8221-6 C. trav.]] I), mais il peut la renverser s'il prouve les trois critères du salariat ([[Art. L. 8221-6 C. trav.\|Art. L. 8221-6 C. trav.]] II).
+   - **Prestation de travail :** Jack assure personnellement la garde et la protection physique rapprochée de David P. et de sa famille.
+   - **Rémunération :** il perçoit une somme fixe mensuelle (1 400 €) ainsi qu'un avantage en nature (logement sur place).
+   - **Lien de subordination juridique (faisceau d'indices) :**
+     - *Pouvoir de direction et service organisé :* Jack travaille de façon **exclusive** pour David, reçoit ses ordres quotidiens d'un collaborateur/secrétaire, respecte des horaires imposés chaque semaine et se voit remettre son matériel professionnel (armes, équipements) par son cocontractant ;
+     - *Pouvoir de contrôle :* toute absence doit être préalablement autorisée ;
+     - *Pouvoir de sanction :* même sans sanction disciplinaire intermédiaire formalisée, la faculté d'éviction immédiate et de rupture brutale du contrat découlant du pouvoir de direction/contrôle confirme l'autorité patronale.
+   - **Conclusion et demandes :** la présomption est renversée et la relation est requalifiée en **[[CDI\|CDI]] à temps complet**. Jack B. doit saisir le **[[Conseil de Prud'hommes\|Conseil de Prud'hommes]]** pour réclamer : (1) la requalification en CDI à temps complet et un rappel de salaire (SMIC / minimum conventionnel), (2) l'indemnisation de la rupture qualifiée de [[Licenciement\|licenciement verbal]] sans cause réelle et sérieuse ni procédure (préavis, indemnité de licenciement de l'[[Art. L. 1234-9 C. trav.\|Art. L. 1234-9 C. trav.]] compte tenu des plusieurs années d'ancienneté, indemnités des [[Art. L. 1235-2 C. trav.\|Art. L. 1235-2 C. trav.]] / [[Art. L. 1235-3 C. trav.\|Art. L. 1235-3 C. trav.]]), (3) le cas échéant, l'indemnité forfaitaire de 6 mois pour travail dissimulé s'il rapporte la preuve du caractère intentionnel.
+
+> [!check]- Remarques méthodologiques et pièges à éviter
+> - **Ne jamais s'arrêter à l'inscription au RCS :** poser systématiquement le mécanisme en deux temps de l'[[Art. L. 8221-6 C. trav.\|Art. L. 8221-6 C. trav.]] (I : présomption simple → II : renversement par le fait).
+> - **Travail dissimulé non automatique :** depuis [[Cass. soc., 3 juin 2009\|Cass. soc., 3 juin 2009]] (4e moyen), la seule requalification ne suffit pas ; il faut démontrer l'**intention** de David de contourner le droit du travail (ex. maintien délibéré d'un faux contrat indépendant malgré l'exclusivité et les horaires imposés).
+
+---
+
+### Cas pratique n° 2 — Pénélope F. (Entraide familiale vs salariat)
+
+> [!abstract] Énoncé synthétique
+> François F. gère une société commercialisant des costumes haut de gamme. Depuis quatre mois, son épouse Pénélope l'assiste régulièrement dans des tâches administratives (standard téléphonique, rédaction de notes), avec des horaires imposés, du matériel fourni par l'entreprise, une relecture/correction de ses notes par François et un versement de 500 € par mois en espèces. Un matin, excédé, François lui demande brutalement de quitter l'entreprise et de ne plus revenir, soutenant qu'elle n'a jamais été salariée. Pénélope demande si François était son employeur et quels sont ses droits.
+
+#### Résolution
+
+1. **Réponse directe et question de droit**
+   - **Réponse directe :** Oui. Bien que l'entraide entre époux soit admise hors salariat, la régularité de l'activité (4 mois), la rémunération mensuelle (500 €) et les directives/sanction exercées dépassent le cadre de l'entraide familiale. Pénélope peut faire reconnaître un **contrat de travail** devant le [[Conseil de Prud'hommes\|Conseil de Prud'hommes]], réclamer un rappel au SMIC et contester son **licenciement verbal**.
+   - *Question en fait :* Pénélope peut-elle considérer que François était juridiquement son employeur afin de contester son éviction et faire valoir des droits salariaux ?
+   - *Question en droit :* Le conjoint d'un dirigeant qui accomplit des tâches régulières dans l'entreprise moyennant une contrepartie financière et sous les directives du gérant relève-t-il de l'entraide familiale ou du contrat de travail ?
+
+2. **Majeure — Règles de droit applicables**
+   - **Notion et limites de l'entraide familiale :** les conjoints, ascendants ou descendants d'un chef d'entreprise peuvent apporter leur concours au titre de l'entraide familiale, qui exclut par nature le contrat de travail. Toutefois, selon la définition retenue par l'URSSAF et la jurisprudence, l'entraide familiale s'entend d'« *une aide ou une assistance apportée dans le cadre familial, nécessairement exercée de manière **occasionnelle et spontanée**, en dehors de toute rémunération et de tout lien de subordination* ».
+   - **Principe de réalité et critères du contrat de travail ([[Arrêt Labbane, Cass. soc., 19 décembre 2000\|Arrêt Labbane, Cass. soc., 19 décembre 2000]], [[Cass. civ., 22 juillet 1954\|Cass. civ., 22 juillet 1954]], [[Arrêt Société Générale, Cass. soc., 13 novembre 1996\|Arrêt Société Générale, Cass. soc., 13 novembre 1996]]) :** dès lors que sont cumulativement réunis (1) une prestation de travail personnelle, (2) une rémunération et (3) un lien de subordination juridique (pouvoirs de direction, de contrôle et de sanction), le juge doit restituer la qualification de contrat de travail indépendamment des liens matrimoniaux.
+   - **Conséquences :** application du droit du travail d'ordre public (notamment respect du SMIC horaire pour les heures travaillées, bulletins de paie) et soumission de la rupture au régime du [[Licenciement\|Licenciement]] ([[Art. L. 1232-1 C. trav.\|Art. L. 1232-1 C. trav.]], [[Art. L. 1232-2 C. trav.\|Art. L. 1232-2 C. trav.]], [[Art. L. 1235-3 C. trav.\|Art. L. 1235-3 C. trav.]] ; compétence du [[Conseil de Prud'hommes\|Conseil de Prud'hommes]], [[Art. L. 1411-1 C. trav.\|Art. L. 1411-1 C. trav.]]).
+
+3. **Mineure — Application en l'espèce et conclusion**
+   - **Exclusion de l'entraide familiale :** les conditions strictes de l'entraide ne sont pas remplies : l'aide de Pénélope dure depuis quatre mois de manière suivie (ni ponctuelle ni purement spontanée), donne lieu à une somme mensuelle versée en liquide et s'effectue sous une autorité hiérarchique directe.
+   - **Caractérisation des trois critères du contrat de travail :**
+     1. *Prestation de travail :* Pénélope assure des fonctions administratives précises (réponse téléphonique, rédaction de notes) ;
+     2. *Rémunération :* elle perçoit 500 € par mois en espèces en contrepartie de ce travail ;
+     3. *Lien de subordination juridique :*
+        - **Pouvoir de direction :** François lui assigne les sujets de ses notes, fixe ses horaires de présence et fournit le matériel ;
+        - **Pouvoir de contrôle :** il relit son travail et lui impose de refaire ses notes ;
+        - **Pouvoir de sanction :** il l'évince unilatéralement et brutalement de l'entreprise en lui interdisant d'y revenir.
+   - **Conclusion et droits de Pénélope :** François avait bien la qualité d'employeur. Pénélope peut saisir le **[[Conseil de Prud'hommes\|Conseil de Prud'hommes]]** pour faire reconnaître l'existence d'un **[[CDI\|CDI]]** depuis quatre mois, obtenir un **rappel de salaire sur la base du SMIC** (si les 500 € versés en liquide sont inférieurs au minimum légal pour sa durée de travail — présumée à temps complet faute d'écrit), ainsi que l'indemnisation de son **licenciement verbal** irrégulier et sans cause réelle et sérieuse ([[Art. L. 1235-2 C. trav.\|Art. L. 1235-2 C. trav.]], [[Art. L. 1235-3 C. trav.\|Art. L. 1235-3 C. trav.]], outre la question éventuelle du travail dissimulé si l'intention frauduleuse de François est caractérisée).
+
+> [!check]- Remarques méthodologiques et pièges à éviter
+> - **Définir l'entraide familiale avant de la refuser :** en cas pratique familial, toujours commencer par poser les 4 critères de l'entraide (*occasionnelle, spontanée, gratuite, non subordonnée*) avant de montrer quel(s) critère(s) basculent vers le salariat.
+> - **Paiement en liquide :** le versement « au noir » en espèces ne fait pas obstacle à la qualification de rémunération ; il renforce au contraire l'indice de dissimulation éventuelle et fonde la demande de rappel au SMIC.

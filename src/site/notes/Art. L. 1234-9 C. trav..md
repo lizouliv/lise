@@ -1,9 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/art-l-1234-9-c-trav/","ctime":"2026-11-19T19:37:56.272+01:00","mtime":"2026-11-19T19:59:01.123+01:00","dg-note-properties":{"date created":"2026-11-19, 19 36","date modified":"2026-11-19, 19 55","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Code]]","part":null}}
+{"dg-publish":true,"permalink":"/art-l-1234-9-c-trav/","ctime":"2026-11-19T19:37:56.272+01:00","mtime":"2026-11-27T09:32:46.247+01:00","dg-note-properties":{"date created":"2026-11-19, 19 36","date modified":"2026-11-27, 9 32","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Code]]","part":null}}
 ---
 
 
-# Art. L. 1234-9 C. trav.
+# Art. L. 1234-9 C. trav
 
 Le salarié titulaire d'un contrat de travail à durée indéterminée, licencié alors qu'il compte 8 mois d'ancienneté ininterrompus au service du même employeur, a droit, sauf en cas de [[Faute grave\|faute grave]], à une indemnité de licenciement.
 

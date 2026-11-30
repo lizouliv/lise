@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/art-l-1235-1-c-trav/","ctime":"2026-11-12T14:50:23.265+01:00","mtime":"2026-11-18T17:14:43.485+01:00","dg-note-properties":{"date created":"2026-11-12, 14 50","date modified":"2026-11-18, 17 15","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Code]]","part":null}}
+{"dg-publish":true,"permalink":"/art-l-1235-1-c-trav/","ctime":"2026-11-12T14:50:23.265+01:00","mtime":"2026-11-27T14:40:38.257+01:00","dg-note-properties":{"date created":"2026-11-12, 14 50","date modified":"2026-11-27, 14 41","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Code]]","part":null}}
 ---
 
 
@@ -14,3 +14,7 @@ A défaut d'accord, le juge, à qui il appartient d'apprécier la régularité d
 Il justifie dans le jugement qu'il prononce le montant des indemnités qu'il octroie.
 
 **Si un doute subsiste, il profite au salarié.**
+
+*En vigueur depuis le 2017-09-24 — [Légifrance](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035643446)*
+
+**Cité dans :** [[Cause réelle et sérieuse\|Cause réelle et sérieuse]], [[Charge de la preuve de la cause réelle et sérieuse\|Charge de la preuve de la cause réelle et sérieuse]], [[Exos TD 5 - L'évolution du contrat de travail\|Exos TD 5 - L'évolution du contrat de travail]], [[Partie 3 - La disparition du contrat de travail\|Partie 3 - La disparition du contrat de travail]]

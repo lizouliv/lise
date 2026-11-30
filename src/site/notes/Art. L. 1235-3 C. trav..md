@@ -1,9 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/art-l-1235-3-c-trav/","ctime":"2026-11-19T19:37:59.154+01:00","mtime":"2026-11-19T19:59:01.123+01:00","dg-note-properties":{"date created":"2026-11-19, 19 36","date modified":"2026-11-19, 19 55","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Code]]","part":null}}
+{"dg-publish":true,"permalink":"/art-l-1235-3-c-trav/","ctime":"2026-11-19T19:37:59.154+01:00","mtime":"2026-11-27T09:32:27.616+01:00","dg-note-properties":{"date created":"2026-11-19, 19 36","date modified":"2026-11-27, 9 32","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Code]]","part":null}}
 ---
 
 
-# Art. L. 1235-3 C. trav.
+# Art. L. 1235-3 C. trav
 
 Si le licenciement d'un salarié survient pour une cause qui n'est pas réelle et sérieuse, le juge peut proposer la réintégration du salarié dans l'entreprise, avec maintien de ses avantages acquis.
 

@@ -1,9 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/cass-soc-3-fevrier-2010/","ctime":"2026-11-16T13:22:06.789+01:00","mtime":"2026-11-19T19:59:01.139+01:00","dg-note-properties":{"date created":"2026-11-16, 13 22","date modified":"2026-11-19, 19 55","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Arret]]","part":null}}
+{"dg-publish":true,"permalink":"/cass-soc-3-fevrier-2010/","ctime":"2026-11-16T13:22:06.789+01:00","mtime":"2026-11-27T14:41:13.044+01:00","dg-note-properties":{"date created":"2026-11-16, 13 22","date modified":"2026-11-27, 14 42","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Arret]]","part":null}}
 ---
 
 
-# Cass. soc., 3 février 2010 (n° 08-44.435)
+# Cass. soc., 3 février 2010 (n° 08-41.412)
 
 > [!abstract] Portée de l'arrêt
 > **Conditions de licéité de l'affectation temporaire hors du secteur géographique :**
@@ -19,8 +19,11 @@ L'affectation occasionnelle en dehors du secteur géographique habituel peut ne 
 
 À défaut (notamment en cas de notification brutale sans précision sur la durée prévisible), la mesure constitue une modification unilatérale du contrat de travail que le salarié peut valablement refuser.
 
+*Source : [Légifrance](https://www.legifrance.gouv.fr/juri/id/JURITEXT000021788236)*
+
 ## Liens associés
 - [[Modification du contrat de travail d'un salarié\|Modification du contrat de travail d'un salarié]]
 - [[Art. L. 1221-1 C. trav.\|Art. L. 1221-1 C. trav.]]
+- [[Art. 1103 C. civ.\|Art. 1103 C. civ.]]
 - [[Cour de cassation\|Cour de cassation]]
 - [[Exos TD 5 - L'évolution du contrat de travail\|Exos TD 5 - L'évolution du contrat de travail]]
