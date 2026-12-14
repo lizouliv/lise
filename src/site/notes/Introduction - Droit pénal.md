@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/introduction-droit-penal/","tags":["AES/S3/pénal","CM","droit","AES/S3"],"ctime":"2026-11-18T13:30:22.523+01:00","mtime":"2026-11-18T16:57:50.539+01:00","dg-note-properties":{"date created":"2026-09-09, 10 11","date modified":"2026-11-18, 13 30","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/CM]]","part":"[[References/0]]","tags":["AES/S3/pénal","CM","droit","AES/S3"]}}
+{"dg-publish":true,"permalink":"/introduction-droit-penal/","tags":["AES/S3/pénal","CM","droit","AES/S3"],"ctime":"2026-11-18T13:30:22.523+01:00","mtime":"2026-12-02T14:29:15.665+01:00","dg-note-properties":{"date created":"2026-09-09, 10 11","date modified":"2026-12-02, 14 30","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/CM]]","part":"[[References/0]]","tags":["AES/S3/pénal","CM","droit","AES/S3"]}}
 ---
 
 
@@ -83,6 +83,9 @@ Le **[[Nouveau Code pénal de 1992\|Code pénal actuel]]** est entré en vigueur
 | Moyens           | Garde à vue      | Opportunité des poursuites :<br>- classer l'affaire<br>- poursuites | Enquête par moyens coercitifs :<br>- détention provisoire                         | - Juridiction compétente (contraventions, délits, crimes)                                                                                                    |
 | Conclusion       | Compte-rendu     | Déclencher le procès pénal                                          | Procès pénal                                                                      | Directement en phase de jugement sans instruction                                                                                                            |
 | Rend des comptes | Ministère public | Saisine du juge d'instruction                                       | Chambre de l'instruction                                                          |                                                                                                                                                              |
+
+> [!note] **Procès pénal — Périmètre d'examen (fin du CM de 20 h)**
+> Faute de temps dans l'enveloppe horaire, la partie du syllabus dédiée au procès pénal n'a pas été développée : pour l'examen, il suffit de retenir ces repères généraux (notamment que le **ministère public** déclenche l'action publique, mais que la **victime** peut également déclencher le procès pénal).
 
 - **Dans le Code pénal, la règle juridique dispose d'une numérotation décimale à 3 chiffres** :
   - 1er chiffre : livre
@@ -246,7 +249,7 @@ Elle est constituée de l'infraction de base à laquelle le législateur a adjoi
 
 - [[PLAN DE COURS - Droit pénal\|PLAN DE COURS - Droit pénal]]
 - [[Droit pénal - méthodo\|Droit pénal - méthodo]]
-- [[Partie 1 - La norme pénale\|Partie 1 - La norme pénale]]
+- [[Chapitre 1 - Classification, légalité et interprétation pénale\|Chapitre 1 - Classification, légalité et interprétation pénale]]
 - [[Art. 5 DDHC 1789\|Art. 5 DDHC 1789]]
 - [[Art. 34 Const.\|Art. 34 Const.]]
 - [[Art. 37 Const.\|Art. 37 Const.]]

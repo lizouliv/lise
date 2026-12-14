@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/art-l-6-ccp/","ctime":"2026-11-26T17:50:31.117+01:00","mtime":"2026-11-26T17:50:31.117+01:00","dg-note-properties":{"date created":"2026-11-26, 17 50","date modified":"2026-11-26, 17 50","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Administratif]]","form":"[[References/Code]]","part":null}}
+{"dg-publish":true,"permalink":"/art-l-6-ccp/","ctime":"2026-11-26T17:50:31.117+01:00","mtime":"2026-12-03T19:14:36.958+01:00","dg-note-properties":{"date created":"2026-11-26, 17 50","date modified":"2026-12-03, 19 15","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Administratif]]","form":"[[References/Code]]","part":null}}
 ---
 
 
@@ -21,4 +21,4 @@ A ce titre :
 
 *En vigueur depuis le 2019-04-01 — [Légifrance](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037703242)*
 
-**Cité dans :** [[Les actes non-décisoires et les contrats administratifs\|Les actes non-décisoires et les contrats administratifs]], [[Contrats administratifs\|Contrats administratifs]], [[Marchés publics\|Marchés publics]], [[Concessions de service public\|Concessions de service public]]
+**Cité dans :** [[Les actes non-décisoires et les contrats administratifs\|Les actes non-décisoires et les contrats administratifs]], [[Les contrats administratifs - Critères et régime juridique\|Les contrats administratifs - Critères et régime juridique]], [[Contrats administratifs\|Contrats administratifs]], [[Marchés publics\|Marchés publics]], [[Concessions de service public\|Concessions de service public]], [[Théorie de l'imprévision\|Théorie de l'imprévision]]

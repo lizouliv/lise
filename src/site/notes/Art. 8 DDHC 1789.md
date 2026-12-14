@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/art-8-ddhc-1789/","ctime":"2026-11-08T18:47:18.745+01:00","mtime":"2026-11-18T17:14:43.467+01:00","dg-note-properties":{"date created":"2026-10-13, 23 27","date modified":"2026-11-18, 17 15","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null}}
+{"dg-publish":true,"permalink":"/art-8-ddhc-1789/","ctime":"2026-11-08T18:47:18.745+01:00","mtime":"2026-12-02T14:29:25.840+01:00","dg-note-properties":{"date created":"2026-10-13, 23 27","date modified":"\\\"2026-12-02, 14 31\\\"","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null}}
 ---
 
 
@@ -9,4 +9,4 @@ La Loi ne doit établir que des peines strictement et évidemment nécessaires, 
 
 *En vigueur depuis le 1789-08-26*
 
-**Cité dans :** [[Individualisation judiciaire\|Individualisation judiciaire]], [[Partie 1 - La norme pénale\|Partie 1 - La norme pénale]]
+**Cité dans :** [[Individualisation judiciaire\|Individualisation judiciaire]], [[Chapitre 1 - Classification, légalité et interprétation pénale\|Chapitre 1 - Classification, légalité et interprétation pénale]], [[Chapitre 2 - L'application de la loi pénale dans le temps et dans l'espace\|Chapitre 2 - L'application de la loi pénale dans le temps et dans l'espace]]

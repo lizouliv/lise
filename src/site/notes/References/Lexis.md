@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/references/lexis/","ctime":"2026-11-18T18:49:39.436+01:00","mtime":"2026-11-26T18:27:59.695+01:00","dg-note-properties":{"date created":"2026-11-18, 18 50","date modified":"2026-11-18, 18 50","sector":"[[References]]","semester":null,"class":null,"form":"[[References/Lexis]]","part":null,"tags":[]}}
+{"dg-publish":true,"permalink":"/references/lexis/","ctime":"2026-11-18T18:49:39.436+01:00","mtime":"2026-12-03T15:17:28.306+01:00","dg-note-properties":{"date created":"2026-11-18, 18 49","date modified":"2026-12-03, 15 17","sector":"[[References]]","semester":null,"class":null,"form":"[[References/Lexis]]","part":null,"tags":[]}}
 ---
 
 

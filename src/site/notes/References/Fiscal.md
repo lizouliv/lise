@@ -1,10 +1,14 @@
 ---
-{"dg-publish":true,"permalink":"/references/fiscal/","ctime":"2026-09-21T23:19:01.732+02:00","mtime":"2026-11-26T18:27:59.650+01:00","dg-note-properties":{"date created":"2026-09-21, 23 19","date modified":"2026-11-19, 20 09","sector":"[[References/In Olivum]]","semester":"[[References/S3]]","class":null,"form":null,"part":null,"tags":[],"cover":"[[Attachments/Fête_de_l'Etre_suprême_2.jpg]]"}}
+{"dg-publish":true,"permalink":"/references/fiscal/","ctime":"2026-09-21T23:19:01.732+02:00","mtime":"2026-12-10T21:21:20.232+01:00","dg-note-properties":{"date created":"2026-09-21, 23 19","date modified":"2026-12-10, 21 21","sector":"[[References/In Olivum]]","semester":"[[References/S3]]","class":null,"form":null,"part":null,"tags":[],"cover":"[[Attachments/Fête_de_l'Etre_suprême_2.jpg]]"}}
 ---
 
 
 # [[References/Fiscal\|Fiscal]]
 
+- [[Sujet - Galop d'essai Fiscalité des entreprises 23 nov. 2026\|Sujet - Galop d'essai Fiscalité des entreprises 23 nov. 2026]]: — 14/12/2026
+- [[Plan de révision CT - Fiscalité des entreprises 2026\|Plan de révision CT - Fiscalité des entreprises 2026]]: — 10/12/2026
+- [[Sujet - CC Fiscalité des entreprises 19 nov. 2025\|Sujet - CC Fiscalité des entreprises 19 nov. 2025]]: — 03/12/2026
+- [[Sujet - Partiel Fiscalité des entreprises 16 déc. 2025 (M. Lamulle)\|Sujet - Partiel Fiscalité des entreprises 16 déc. 2025 (M. Lamulle)]]: — 03/12/2026
 - [[Correction CC Fiscalité 2026\|Correction CC Fiscalité 2026]]: — 23/11/2026
 - [[Entraînement Fiscalité - BIC, IS, IR\|Entraînement Fiscalité - BIC, IS, IR]]: — 20/11/2026
 - [[CE, 21 août 1996, SA Sife\|CE, 21 août 1996, SA Sife]]: — 19/11/2026

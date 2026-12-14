@@ -5,6 +5,8 @@
 
 # [[References/Micro\|Micro]]
 
+- [[Sujet - Partiel Microéconomie de la production 2025-2026 (M. Danau)\|Sujet - Partiel Microéconomie de la production 2025-2026 (M. Danau)]]: — 03/12/2026
+- [[prépa CT microéconomie\|prépa CT microéconomie]]: — 02/12/2026
 - [[La fonction d'offre agrégée\|La fonction d'offre agrégée]]: — 25/11/2026
 - [[Agrégation horizontale\|Agrégation horizontale]]: — 25/11/2026
 - [[Fonction d'offre individuelle\|Fonction d'offre individuelle]]: — 25/11/2026

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/art-131-37-c-pen/","ctime":"2026-11-25T11:38:50.170+01:00","mtime":"2026-11-25T13:43:30.026+01:00","dg-note-properties":{"date created":"2026-11-25, 11 38","date modified":"2026-11-25, 13 43","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null}}
+{"dg-publish":true,"permalink":"/art-131-37-c-pen/","ctime":"2026-11-25T11:38:50.170+01:00","mtime":"2026-12-02T14:29:25.836+01:00","dg-note-properties":{"date created":"2026-11-25, 11 38","date modified":"\\\"2026-12-02, 14 31\\\"","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null}}
 ---
 
 
@@ -12,4 +12,4 @@ En matière correctionnelle, les personnes morales encourent également la peine
 
 *En vigueur depuis le 2016-12-11*
 
-**Cité dans :** [[Partie 2 - La responsabilité pénale\|Partie 2 - La responsabilité pénale]], [[Personne morale\|Personne morale]]
+**Cité dans :** [[Chapitre 4 - Les acteurs de l'infraction\|Chapitre 4 - Les acteurs de l'infraction]], [[Personne morale\|Personne morale]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personne-morale/","ctime":"2026-11-18T11:56:35.243+01:00","mtime":"2026-11-25T13:43:55.038+01:00","dg-note-properties":{"date created":"2026-11-18, 11 56","date modified":"2026-11-25, 13 43","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Notion]]","part":null}}
+{"dg-publish":true,"permalink":"/personne-morale/","ctime":"2026-11-18T11:56:35.243+01:00","mtime":"2026-12-02T14:29:25.859+01:00","dg-note-properties":{"date created":"2026-11-18, 11 56","date modified":"\\\"2026-12-02, 14 31\\\"","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Notion]]","part":null}}
 ---
 
 
@@ -15,4 +15,4 @@ Groupement doté de la [[Personnalité juridique\|Personnalité juridique]] dont
   - *Personnes morales de droit public :* Exclusion de l'État ; les collectivités territoriales et leurs groupements ne sont responsables que dans l'exercice d'activités susceptibles de délégation de service public (délégable : [[T. corr. Narbonne, 12 mars 1999\|T. corr. Narbonne, 12 mars 1999]] ; non délégable : [[Crim., 12 décembre 2000, Affaire du Drac\|Crim., 12 décembre 2000, Affaire du Drac]]).
 - **Peines principales ([[Art. 131-37 C. pén.\|Art. 131-37 C. pén.]], [[Art. 131-38 C. pén.\|Art. 131-38 C. pén.]]) :** Amende fixée au quintuple de celle des personnes physiques (ou 1 000 000 € pour les crimes dépourvus d'amende).
 
-**Cité dans :** [[Partie 2 - La responsabilité pénale\|Partie 2 - La responsabilité pénale]]
+**Cité dans :** [[Chapitre 4 - Les acteurs de l'infraction\|Chapitre 4 - Les acteurs de l'infraction]]

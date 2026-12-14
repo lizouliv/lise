@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/droit-du-travail-methodo/","tags":["travail","CM","droit","AES/S3"],"ctime":"2026-09-10T11:40:22.637+02:00","mtime":"2026-11-19T20:09:51.232+01:00","dg-note-properties":{"tags":["travail","CM","droit","AES/S3"],"class":"[[References/Travail]]","sector":"[[References/AES]]","semester":"[[References/S3]]","form":"[[References/CM]]","part":"[[References/0]]","date created":"2026-09-10, 11 40","date modified":"2026-11-19, 20 09"}}
+{"dg-publish":true,"permalink":"/droit-du-travail-methodo/","tags":["travail","CM","droit","AES/S3"],"ctime":"2026-09-10T11:40:22.637+02:00","mtime":"2026-12-03T21:19:59.814+01:00","dg-note-properties":{"tags":["travail","CM","droit","AES/S3"],"class":"[[References/Travail]]","sector":"[[References/AES]]","semester":"[[References/S3]]","form":"[[References/CM]]","part":"[[References/0]]","date created":"2026-09-10, 11 40","date modified":"2026-12-03, 21 22"}}
 ---
 
 
@@ -101,6 +101,7 @@ Rappel des 5 éléments clés de la fiche d'arrêt (à mobiliser aussi pour expl
 | **CDD** | Renouvellement / Durée max (à défaut d'accord de branche) | **18 mois** max ; **2 renouvellements** max | [[Art. L. 1242-8-1 C. trav.\|Art. L. 1242-8-1 C. trav.]] / [[Art. L. 1243-13-1 C. trav.\|Art. L. 1243-13-1 C. trav.]] |
 | **CDD** | Délai de carence post-licenciement économique | **6 mois** (sauf CDD $\le 3$ mois non renouvelable ou export) | [[Art. L. 1242-5 C. trav.\|Art. L. 1242-5 C. trav.]] |
 | **Temps partiel** | Prévenance de modification de la répartition des horaires | **7 jours ouvrés** minimum | [[Art. L. 3123-11 C. trav.\|Art. L. 3123-11 C. trav.]] |
+| **Temps partiel** | Prévenance pour demander des heures complémentaires | **3 jours** minimum (refus non fautif en deçà) | [[Art. L. 3123-10 C. trav.\|Art. L. 3123-10 C. trav.]] |
 | **Embauche** | Visite d'information et de prévention | Dans les **3 mois** suivant la prise de poste | [[Art. R. 4624-10 C. trav.\|Art. R. 4624-10 C. trav.]] |
 | **Période d'essai** | Durées initiales max (CDI) / renouvelées max | **2 / 3 / 4 mois** (renouvelées : **4 / 6 / 8 mois**) | [[Art. L. 1221-19 C. trav.\|Art. L. 1221-19 C. trav.]] / [[Art. L. 1221-21 C. trav.\|Art. L. 1221-21 C. trav.]] |
 | **Période d'essai** | Prévenance employeur ($< 8$j / 8j–1m / 1–3m / $> 3$m) | **24 h / 48 h / 2 semaines / 1 mois** | [[Art. L. 1221-25 C. trav.\|Art. L. 1221-25 C. trav.]] |
@@ -137,5 +138,7 @@ Rappel des 5 éléments clés de la fiche d'arrêt (à mobiliser aussi pour expl
 - [[Exos TD 4 - Le pouvoir disciplinaire de l'employeur\|Exos TD 4 - Le pouvoir disciplinaire de l'employeur]]
 - [[Exos TD 5 - L'évolution du contrat de travail\|Exos TD 5 - L'évolution du contrat de travail]]
 - [[Exos TD 6 - Travailleurs des plateformes et lien de subordination\|Exos TD 6 - Travailleurs des plateformes et lien de subordination]]
+- [[Bilan Révision - Droit du travail Séances 1 à 3\|Bilan Révision - Droit du travail Séances 1 à 3]]
+- [[Drive/Lise/S3/Droit du travail/Sujets/Boost Annales M. Thiberge - Corrigés & Sujets Types\|Boost Annales M. Thiberge - Corrigés & Sujets Types]]
 - [[Lexis 360/Méthodologie/Lexis - Maîtriser le commentaire d'arrêt\|Lexis - Maîtriser le commentaire d'arrêt]]
 - [[Lexis 360/Méthodologie/Lexis - Résoudre un cas pratique\|Lexis - Résoudre un cas pratique]]

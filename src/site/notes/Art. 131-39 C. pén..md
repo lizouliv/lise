@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/art-131-39-c-pen/","ctime":"2026-11-25T13:19:53.905+01:00","mtime":"2026-11-25T13:43:26.574+01:00","dg-note-properties":{"date created":"2026-11-25, 13 20","date modified":"2026-11-25, 13 43","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null}}
+{"dg-publish":true,"permalink":"/art-131-39-c-pen/","ctime":"2026-11-25T13:19:53.905+01:00","mtime":"2026-12-02T14:29:25.837+01:00","dg-note-properties":{"date created":"2026-11-25, 13 20","date modified":"\\\"2026-12-02, 14 31\\\"","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null}}
 ---
 
 
@@ -23,4 +23,4 @@ Les peines définies aux 1° et 3° ci-dessus ne sont pas applicables aux person
 
 *En vigueur depuis le 2014-07-12*
 
-**Cité dans :** [[Partie 2 - La responsabilité pénale\|Partie 2 - La responsabilité pénale]]
+**Cité dans :** [[Chapitre 4 - Les acteurs de l'infraction\|Chapitre 4 - Les acteurs de l'infraction]]

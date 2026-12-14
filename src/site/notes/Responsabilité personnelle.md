@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/responsabilite-personnelle/","ctime":"2026-11-25T10:21:23.874+01:00","mtime":"2026-11-25T13:43:53.114+01:00","dg-note-properties":{"date created":"2026-11-25, 10 21","date modified":"2026-11-25, 13 43","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Notion]]","part":null}}
+{"dg-publish":true,"permalink":"/responsabilite-personnelle/","ctime":"2026-11-25T10:21:23.874+01:00","mtime":"2026-12-02T14:29:25.860+01:00","dg-note-properties":{"date created":"2026-11-25, 10 21","date modified":"\\\"2026-12-02, 14 31\\\"","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Notion]]","part":null}}
 ---
 
 
@@ -13,4 +13,4 @@ Principe directeur du droit pénal posé par l'[[Art. 121-1 C. pén.\|Art. 121-1
   1. **Organe collégial** (conseil d'administration, assemblée générale, conseil municipal…) : impossibilité d'individualiser la responsabilité pénale de chaque membre.
   2. **[[Loi du 10 juillet 2000\|Loi du 10 juillet 2000]] ([[Art. 121-3 al. 3 et 4 C. pén.\|Art. 121-3 al. 3 et 4 C. pén.]])** : en matière d'[[Infraction non intentionnelle\|infractions non intentionnelles]], l'exigence d'une faute qualifiée pour l'auteur indirect ne bénéficie qu'aux [[Personnes physiques\|personnes physiques]] ; une faute simple suffit à engager la personne morale.
 
-**Cité dans :** [[Partie 2 - La responsabilité pénale\|Partie 2 - La responsabilité pénale]], [[Auteur\|Auteur]]
+**Cité dans :** [[Chapitre 4 - Les acteurs de l'infraction\|Chapitre 4 - Les acteurs de l'infraction]], [[Auteur\|Auteur]]

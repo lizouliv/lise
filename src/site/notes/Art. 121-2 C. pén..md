@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/art-121-2-c-pen/","ctime":"2026-11-25T13:19:50.491+01:00","mtime":"2026-11-25T13:43:32.158+01:00","dg-note-properties":{"date created":"2026-11-25, 10 23","date modified":"2026-11-25, 13 43","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null}}
+{"dg-publish":true,"permalink":"/art-121-2-c-pen/","ctime":"2026-11-25T13:19:50.491+01:00","mtime":"2026-12-02T14:29:25.834+01:00","dg-note-properties":{"date created":"2026-11-25, 10 23","date modified":"\\\"2026-12-02, 14 31\\\"","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null}}
 ---
 
 
@@ -13,4 +13,4 @@ La responsabilité pénale des personnes morales n'exclut pas celle des personne
 
 *En vigueur depuis le 2005-12-31*
 
-**Cité dans :** [[Partie 2 - La responsabilité pénale\|Partie 2 - La responsabilité pénale]], [[Personne morale\|Personne morale]], [[Principe de spécialité\|Principe de spécialité]], [[Responsabilité personnelle\|Responsabilité personnelle]]
+**Cité dans :** [[Chapitre 4 - Les acteurs de l'infraction\|Chapitre 4 - Les acteurs de l'infraction]], [[Personne morale\|Personne morale]], [[Principe de spécialité\|Principe de spécialité]], [[Responsabilité personnelle\|Responsabilité personnelle]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/art-111-3-c-pen/","ctime":"2026-11-08T18:47:18.723+01:00","mtime":"2026-11-18T17:14:43.440+01:00","dg-note-properties":{"date created":"2026-10-05, 11 45","date modified":"2026-11-18, 17 15","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null,"tags":[]}}
+{"dg-publish":true,"permalink":"/art-111-3-c-pen/","ctime":"2026-11-08T18:47:18.723+01:00","mtime":"2026-12-02T14:29:25.833+01:00","dg-note-properties":{"date created":"2026-10-05, 11 45","date modified":"\\\"2026-12-02, 14 31\\\"","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null,"tags":[]}}
 ---
 
 
@@ -11,4 +11,4 @@ Nul ne peut être puni d'une peine qui n'est pas prévue par la loi, si l'infrac
 
 *En vigueur depuis le 1994-03-01*
 
-**Cité dans :** [[Partie 1 - La norme pénale\|Partie 1 - La norme pénale]]
+**Cité dans :** [[Chapitre 1 - Classification, légalité et interprétation pénale\|Chapitre 1 - Classification, légalité et interprétation pénale]]

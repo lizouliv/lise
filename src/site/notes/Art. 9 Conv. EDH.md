@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/art-9-conv-edh/","ctime":"2026-11-08T18:47:18.747+01:00","mtime":"2026-11-18T17:14:43.469+01:00","dg-note-properties":{"date created":"2026-10-05, 20 26","date modified":"2026-11-18, 17 15","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null,"tags":[]}}
+{"dg-publish":true,"permalink":"/art-9-conv-edh/","ctime":"2026-11-08T18:47:18.747+01:00","mtime":"2026-12-02T14:29:25.841+01:00","dg-note-properties":{"date created":"2026-10-05, 20 26","date modified":"\\\"2026-12-02, 14 31\\\"","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null,"tags":[]}}
 ---
 
 
@@ -13,4 +13,4 @@
 
 *En vigueur depuis le 1950-11-04*
 
-**Cité dans :** [[Partie 1 - La norme pénale\|Partie 1 - La norme pénale]]
+**Cité dans :** [[Chapitre 1 - Classification, légalité et interprétation pénale\|Chapitre 1 - Classification, légalité et interprétation pénale]]

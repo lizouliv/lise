@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/art-131-38-c-pen/","ctime":"2026-11-25T13:19:52.990+01:00","mtime":"2026-11-25T13:43:28.125+01:00","dg-note-properties":{"date created":"2026-11-25, 13 20","date modified":"2026-11-25, 13 43","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null}}
+{"dg-publish":true,"permalink":"/art-131-38-c-pen/","ctime":"2026-11-25T13:19:52.990+01:00","mtime":"2026-12-02T14:29:25.837+01:00","dg-note-properties":{"date created":"2026-11-25, 13 20","date modified":"\\\"2026-12-02, 14 31\\\"","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null}}
 ---
 
 
@@ -11,4 +11,4 @@ Lorsqu'il s'agit d'un crime pour lequel aucune peine d'amende n'est prévue à l
 
 *En vigueur depuis le 2004-03-10*
 
-**Cité dans :** [[Partie 2 - La responsabilité pénale\|Partie 2 - La responsabilité pénale]], [[Personne morale\|Personne morale]]
+**Cité dans :** [[Chapitre 4 - Les acteurs de l'infraction\|Chapitre 4 - Les acteurs de l'infraction]], [[Personne morale\|Personne morale]]

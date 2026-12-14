@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/crim-25-novembre-2020/","ctime":"2026-11-25T13:20:15.200+01:00","mtime":"2026-11-25T13:43:02.209+01:00","dg-note-properties":{"date created":"2026-11-25, 10 54","date modified":"2026-11-25, 13 43","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Arret]]","part":null}}
+{"dg-publish":true,"permalink":"/crim-25-novembre-2020/","ctime":"2026-11-25T13:20:15.200+01:00","mtime":"2026-12-02T14:29:25.851+01:00","dg-note-properties":{"date created":"2026-11-25, 10 54","date modified":"\\\"2026-12-02, 14 31\\\"","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Arret]]","part":null}}
 ---
 
 
@@ -18,4 +18,4 @@
 - **Application dans le temps :** Reconnaissant le caractère créateur de la jurisprudence, ce revirement plus sévère ne s'applique qu'aux opérations de fusion conclues **postérieurement au 25 novembre 2020** (principe de prévisibilité juridique, [[Art. 7 Conv. EDH\|Art. 7 Conv. EDH]]).
 - **Exception de fraude à la loi pénale :** Lorsque la fusion-absorption a pour objectif de faire échapper la société absorbée à sa responsabilité pénale (hors simple restructuration économique), la condamnation de la société absorbante demeure toujours possible, y compris pour les opérations antérieures.
 
-**Cité dans :** [[Partie 2 - La responsabilité pénale\|Partie 2 - La responsabilité pénale]], [[Personne morale\|Personne morale]], [[Crim., 22 mai 2024\|Crim., 22 mai 2024]]
+**Cité dans :** [[Chapitre 4 - Les acteurs de l'infraction\|Chapitre 4 - Les acteurs de l'infraction]], [[Personne morale\|Personne morale]], [[Crim., 22 mai 2024\|Crim., 22 mai 2024]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cass-soc-18-octobre-1990/","ctime":"2026-11-12T14:46:07.759+01:00","mtime":"2026-11-19T19:59:01.134+01:00","dg-note-properties":{"date created":"2026-11-12, 14 46","date modified":"2026-11-19, 19 55","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Arret]]","part":null}}
+{"dg-publish":true,"permalink":"/cass-soc-18-octobre-1990/","ctime":"2026-11-12T14:46:07.759+01:00","mtime":"2026-12-12T10:22:50.870+01:00","dg-note-properties":{"date created":"2026-11-12, 14 46","date modified":"2026-12-12, 10 22","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Arret]]","part":null}}
 ---
 
 

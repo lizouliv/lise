@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cass-soc-11-mai-2016/","ctime":"2026-10-17T17:06:33.034+02:00","mtime":"2026-11-30T18:23:49.061+01:00","dg-note-properties":{"date created":"2026-10-17, 17 06","date modified":"2026-11-30, 18 28","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Arret]]","part":null}}
+{"dg-publish":true,"permalink":"/cass-soc-11-mai-2016/","ctime":"2026-10-17T17:06:33.034+02:00","mtime":"2026-12-04T16:18:09.957+01:00","dg-note-properties":{"date created":"2026-10-17, 17 06","date modified":"2026-12-04, 16 18","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Travail]]","form":"[[References/Arret]]","part":null}}
 ---
 
 

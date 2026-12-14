@@ -5,6 +5,7 @@
 
 # [[References/GRH\|GRH]]
 
+- [[Sujet - Partiel GRH 2025-2026 (M. Detalle)\|Sujet - Partiel GRH 2025-2026 (M. Detalle)]]: — 03/12/2026
 - [[GRH - Plan\|GRH - Plan]]: — 14/09/2026
 - [[Partie 1 - La gestion des ressources humaines\|Partie 1 - La gestion des ressources humaines]]: — 07/09/2026
 

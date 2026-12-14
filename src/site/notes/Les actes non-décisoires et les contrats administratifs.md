@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/les-actes-non-decisoires-et-les-contrats-administratifs/","ctime":"2026-11-26T17:52:30.797+01:00","mtime":"2026-11-26T18:05:01.939+01:00","dg-note-properties":{"date created":"2026-11-26, 17 50","date modified":"2026-11-26, 18 05","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Administratif]]","form":"[[References/CM]]","part":"[[References/2]]"}}
+{"dg-publish":true,"permalink":"/les-actes-non-decisoires-et-les-contrats-administratifs/","ctime":"2026-11-26T17:52:30.797+01:00","mtime":"2026-12-03T19:15:35.596+01:00","dg-note-properties":{"date created":"2026-11-26, 17 50","date modified":"2026-12-03, 19 15","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Administratif]]","form":"[[References/CM]]","part":"[[References/2]]"}}
 ---
 
 
@@ -128,12 +128,13 @@ Pour identifier un contrat administratif, le **premier critère (prioritaire)** 
    * En principe, la gestion du domaine privé relève du droit privé et du juge judiciaire (la personne publique agissant comme un propriétaire privé).
    * Par dérogation expresse, l'[[Art. L. 3231-1 CGPPP\|Art. L. 3231-1 CGPPP]] dispose que les litiges relatifs aux ventes (cessions) de biens immobiliers appartenant au domaine privé de l'État relèvent du juge administratif.
 
-*(La suite du § 1 sur les critères jurisprudentiels de qualification et le § 2 sur le régime juridique des contrats administratifs seront abordés lors de la séance suivante.)*
+*(La suite du § 1 sur les critères jurisprudentiels de qualification et le § 2 sur le régime juridique des contrats administratifs sont traitées dans [[Les contrats administratifs - Critères et régime juridique\|Les contrats administratifs - Critères et régime juridique]].)*
 
 ---
 
 ## Liens associés
 * [[Chapitre 2 - Les actes d'administration\|Chapitre 2 - Les actes d'administration]]
+* [[Les contrats administratifs - Critères et régime juridique\|Les contrats administratifs - Critères et régime juridique]]
 * [[Actes administratifs unilatéraux\|Actes administratifs unilatéraux]]
 * [[Actes décisoires\|Actes décisoires]]
 * [[Actes non-décisoires\|Actes non-décisoires]]

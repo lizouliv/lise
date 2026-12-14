@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/art-7-conv-edh/","ctime":"2026-11-08T18:47:18.744+01:00","mtime":"2026-11-18T17:14:43.465+01:00","dg-note-properties":{"date created":"2026-10-13, 23 27","date modified":"2026-11-18, 17 15","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null}}
+{"dg-publish":true,"permalink":"/art-7-conv-edh/","ctime":"2026-11-08T18:47:18.744+01:00","mtime":"2026-12-02T14:29:25.840+01:00","dg-note-properties":{"date created":"2026-10-13, 23 27","date modified":"\\\"2026-12-02, 14 31\\\"","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Code]]","part":null}}
 ---
 
 
@@ -13,4 +13,4 @@
 
 *En vigueur depuis le 1950-11-04*
 
-**Cité dans :** [[Partie 1 - La norme pénale\|Partie 1 - La norme pénale]]
+**Cité dans :** [[Chapitre 2 - L'application de la loi pénale dans le temps et dans l'espace\|Chapitre 2 - L'application de la loi pénale dans le temps et dans l'espace]], [[Chapitre 4 - Les acteurs de l'infraction\|Chapitre 4 - Les acteurs de l'infraction]]
