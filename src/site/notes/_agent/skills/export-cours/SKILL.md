@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/agent/skills/export-cours/skill/","ctime":"2026-11-08T19:44:40.000+01:00","mtime":"2026-11-08T19:44:40.000+01:00","dg-note-properties":{"date created":"2026-11-08, 16 04","date modified":"2026-11-08, 19 45","sector":null,"semester":null,"class":null,"form":null,"part":null,"name":"drive-docx","description":"Exporte et convertit les cours partagés au format Word (.docx) dans Drive (cours de Josepha) en notes Markdown enrichies et standardisées dans Drive/Josepha avec frontmatter YAML conforme, extraction d'images et tableaux."}}
+{"dg-publish":true,"permalink":"/agent/skills/export-cours/skill/","ctime":"2026-11-08T19:44:40.000+01:00","mtime":"2026-12-15T16:26:21.417+01:00","dg-note-properties":{"date created":"2026-11-08, 16 04","date modified":"2026-11-08, 19 45","sector":null,"semester":null,"class":null,"form":null,"part":null,"name":"drive-docx","description":"Exporte et convertit les cours partagés au format Word (.docx) dans Drive (cours de Josepha) en notes Markdown enrichies et standardisées dans Drive/Josepha avec frontmatter YAML conforme, extraction d'images et tableaux."}}
 ---
 
 
@@ -32,7 +32,7 @@ date created: "YYYY-MM-DD, HH mm"
 date modified: "YYYY-MM-DD, HH mm"
 sector: "[[Josepha]]"
 semester: "[[S3]]"
-class: "[[Compta]]"
+class: "[[Comptabilité générale]]"
 form: "[[CM]]"
 part: "[[1]]"
 dg-publish: true
@@ -48,7 +48,7 @@ dg-publish: true
   - Droit du travail $\rightarrow$ `"[[Travail]]"`
   - Droit pénal général $\rightarrow$ `"[[Pénal]]"`
   - Fiscalité des entreprises $\rightarrow$ `"[[Fiscal]]"`
-  - Comptabilité générale $\rightarrow$ `"[[Compta]]"`
+  - Comptabilité générale $\rightarrow$ `"[[Comptabilité générale]]"`
   - Gestion des ressources humaines $\rightarrow$ `"[[GRH]]"`
   - Microéconomie de la production $\rightarrow$ `"[[Micro]]"`
   - Continuité et controverses de la pensée économique $\rightarrow$ `"[[CCPE]]"`

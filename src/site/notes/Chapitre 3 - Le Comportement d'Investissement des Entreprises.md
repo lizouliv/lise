@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/chapitre-3-le-comportement-d-investissement-des-entreprises/","tags":["AP/S2/macro","CM","éco","AP/S2"],"ctime":"2026-02-11T12:39:05.000+01:00","mtime":"2026-10-13T17:34:02.606+02:00","dg-note-properties":{"tags":["AP/S2/macro","CM","éco","AP/S2"],"class":"[[Macro]]","sector":"[[References/AES]]","semester":"[[References/S2]]","form":"[[References/CM]]","part":null,"date created":"2026-02-11, 12 39","date modified":"2026-09-21, 23 12"}}
+{"dg-publish":true,"permalink":"/chapitre-3-le-comportement-d-investissement-des-entreprises/","tags":["AP/S2/macro","CM","éco","AP/S2"],"ctime":"2026-02-11T12:39:05.000+01:00","mtime":"2026-12-15T16:26:21.328+01:00","dg-note-properties":{"tags":["AP/S2/macro","CM","éco","AP/S2"],"class":"[[References/Macroéconomie]]","sector":"[[References/AES]]","semester":"[[References/S2]]","form":"[[References/CM]]","part":null,"date created":"2026-02-11, 12 39","date modified":"2026-09-21, 23 12"}}
 ---
 
 

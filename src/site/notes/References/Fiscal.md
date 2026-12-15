@@ -5,6 +5,7 @@
 
 # [[References/Fiscal\|Fiscal]]
 
+- [[Galop d'essai Fiscalité 23 nov. 2026 - Sujet et corrigé (PDF)\|Galop d'essai Fiscalité 23 nov. 2026 - Sujet et corrigé (PDF)]]: — 15/12/2026
 - [[Sujet - Galop d'essai Fiscalité des entreprises 23 nov. 2026\|Sujet - Galop d'essai Fiscalité des entreprises 23 nov. 2026]]: — 14/12/2026
 - [[Plan de révision CT - Fiscalité des entreprises 2026\|Plan de révision CT - Fiscalité des entreprises 2026]]: — 10/12/2026
 - [[Sujet - CC Fiscalité des entreprises 19 nov. 2025\|Sujet - CC Fiscalité des entreprises 19 nov. 2025]]: — 03/12/2026

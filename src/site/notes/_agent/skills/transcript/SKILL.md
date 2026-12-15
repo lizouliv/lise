@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/agent/skills/transcript/skill/","ctime":"2026-11-08T19:42:46.000+01:00","mtime":"2026-11-25T18:53:03.624+01:00","dg-note-properties":{"date created":"2026-11-07, 22 50","date modified":"2026-11-25, 18 53","sector":null,"semester":null,"class":null,"form":null,"part":null,"name":"transcript","description":"Détecte et lit directement les fichiers de transcription brute (.txt, .md, images) dans le dossier Transcripts/ pour les transformer en fiches de cours structurées au format Obsidian, crée ou complète les fiches d'articles, d'arrêts et de notions citées (via Légifrance), vérifie l'intégrité de tous les wikilinks, puis supprime les fichiers sources traités du dossier Transcripts/."}}
+{"dg-publish":true,"permalink":"/agent/skills/transcript/skill/","ctime":"2026-11-08T19:42:46.000+01:00","mtime":"2026-12-15T16:26:21.417+01:00","dg-note-properties":{"date created":"2026-11-07, 22 50","date modified":"2026-11-25, 18 53","sector":null,"semester":null,"class":null,"form":null,"part":null,"name":"transcript","description":"Détecte et lit directement les fichiers de transcription brute (.txt, .md, images) dans le dossier Transcripts/ pour les transformer en fiches de cours structurées au format Obsidian, crée ou complète les fiches d'articles, d'arrêts et de notions citées (via Légifrance), vérifie l'intégrité de tous les wikilinks, puis supprime les fichiers sources traités du dossier Transcripts/."}}
 ---
 
 
@@ -32,7 +32,7 @@ Ce skill permet de localiser automatiquement des fichiers de transcription brute
    - À partir du titre du fichier source ou du contenu de la transcription, déterminer :
      - `sector` : `"[[AES]]"` (réservé exclusivement à `[[AES]]` ; `[[Josepha]]` ne concerne en aucun cas les transcriptions et est réservé au dossier `Drive/`).
      - `semester` : semestre correspondant (ex: `"[[S3]]"`, `"[[S2]]"`).
-     - `class` : matière en wikilink vers sa fiche dans `References/` (ex: `"[[Pénal]]"`, `"[[Administratif]]"`, `"[[Compta]]"`, `"[[Travail]]"`, `"[[Fiscal]]"`, `"[[GRH]]"`, `"[[Micro]]"`, `"[[CCPE]]"`, `"[[Anglais]]"`).
+     - `class` : matière en wikilink vers sa fiche dans `References/` (ex: `"[[Pénal]]"`, `"[[Administratif]]"`, `"[[Comptabilité générale]]"`, `"[[Travail]]"`, `"[[Fiscal]]"`, `"[[GRH]]"`, `"[[Micro]]"`, `"[[CCPE]]"`, `"[[Anglais]]"`).
      - `form` : `"[[CM]]"` pour un cours magistral ou `"[[TD]]"` pour des travaux dirigés.
      - `part` : numéro ou intitulé de la partie/séance en wikilink (ex: `"[[1]]"`, `"[[2]]"`, etc.).
 2. **Cohérence du plan et style** :

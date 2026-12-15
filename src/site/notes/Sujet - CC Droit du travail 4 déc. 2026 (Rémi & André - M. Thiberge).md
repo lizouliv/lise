@@ -10,7 +10,7 @@
 > - **Enseignant :** M. Thiberge · **Date :** 4 décembre 2026 · **Durée :** 1h00 · **Documents autorisés :** Aucun
 > - **Cours et TD associés :** [[Droit du travail - Méthodo\|Droit du travail - Méthodo]] · [[Exos TD 2 - Les differents types de contrat\|Exos TD 2 - Les differents types de contrat]] · [[Exos TD 3 - Les clauses spécifiques du contrat de travail\|Exos TD 3 - Les clauses spécifiques du contrat de travail]] · [[Partie 1 - Chapitre 2 - Les contrats spéciaux\|Partie 1 - Chapitre 2 - Les contrats spéciaux]] · [[Partie 1 - Chapitre 3 - Le recrutement et la période d'essai\|Partie 1 - Chapitre 3 - Le recrutement et la période d'essai]]
 
-![20261204_161623.jpg](/img/user/Attachments/20261204_161623.jpg)
+![[20261204_161623.jpg\|20261204_161623.jpg]]
 
 ---
 

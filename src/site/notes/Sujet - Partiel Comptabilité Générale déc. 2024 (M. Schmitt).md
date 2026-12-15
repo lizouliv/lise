@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sujet-partiel-comptabilite-generale-dec-2024-m-schmitt/","tags":["compta","AES/S3","sujet","partiel"],"ctime":"2026-12-03T21:30:15.780+01:00","mtime":"2026-12-03T21:40:15.262+01:00","dg-note-properties":{"date created":"2026-12-03, 21 32","date modified":"2026-12-03, 21 38","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Compta]]","form":"[[References/Sujet]]","part":null,"tags":["compta","AES/S3","sujet","partiel"]}}
+{"dg-publish":true,"permalink":"/sujet-partiel-comptabilite-generale-dec-2024-m-schmitt/","tags":["compta","AES/S3","sujet","partiel"],"ctime":"2026-12-03T21:30:15.780+01:00","mtime":"2026-12-15T16:26:21.378+01:00","dg-note-properties":{"date created":"2026-12-03, 21 32","date modified":"2026-12-03, 21 38","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Comptabilité générale]]","form":"[[References/Sujet]]","part":null,"tags":["compta","AES/S3","sujet","partiel"]}}
 ---
 
 

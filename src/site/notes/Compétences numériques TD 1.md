@@ -3,7 +3,7 @@
 ---
 
 
-<iframe src="/img/user/M.ADM518-Sem09-TT.pdf" width="100%" height="900px" title="M.ADM518-Sem09-TT.pdf" style="border:1px solid #ccc;"></iframe>
+[[M.ADM518-Sem09-TT.pdf|M.ADM518-Sem09-TT.pdf]]
 
 # TD 1 : Traitement de texte et structuration de document (LibreOffice Writer)
 **Sujet support :** *Alcool et performances scolaires* (sujet prétexte pour la mise en forme)

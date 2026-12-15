@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/reprise-revisions-cc-compta/","ctime":"2026-11-26T22:24:41.006+01:00","mtime":"2026-11-27T19:00:52.329+01:00","dg-note-properties":{"date created":"2026-11-26, 22 24","date modified":"2026-11-27, 19 00","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Compta]]","form":"[[References/TD]]","part":null}}
+{"dg-publish":true,"permalink":"/reprise-revisions-cc-compta/","ctime":"2026-11-26T22:24:41.006+01:00","mtime":"2026-12-15T16:26:21.373+01:00","dg-note-properties":{"date created":"2026-11-26, 22 24","date modified":"2026-11-27, 19 00","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Comptabilité générale]]","form":"[[References/TD]]","part":null}}
 ---
 
 

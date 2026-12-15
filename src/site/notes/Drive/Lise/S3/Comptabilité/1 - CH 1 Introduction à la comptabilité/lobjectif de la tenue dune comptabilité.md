@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/drive/lise/s3/comptabilite/1-ch-1-introduction-a-la-comptabilite/lobjectif-de-la-tenue-dune-comptabilite/","ctime":"2026-12-05T21:49:50.037+01:00","mtime":"2026-12-05T21:49:50.037+01:00","dg-note-properties":{"date created":"2026-12-05, 21 50","date modified":"2026-12-05, 21 50","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Compta]]","form":"[[References/CM]]","part":"[[References/1]]"}}
+{"dg-publish":true,"permalink":"/drive/lise/s3/comptabilite/1-ch-1-introduction-a-la-comptabilite/lobjectif-de-la-tenue-dune-comptabilite/","ctime":"2026-12-05T21:49:50.037+01:00","mtime":"2026-12-15T16:26:21.414+01:00","dg-note-properties":{"date created":"2026-12-05, 21 50","date modified":"2026-12-05, 21 50","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Comptabilité générale]]","form":"[[References/CM]]","part":"[[References/1]]"}}
 ---
 
 

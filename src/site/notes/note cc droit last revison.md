@@ -4,7 +4,7 @@
 
 
 
-![20261204_161623.jpg](/img/user/Attachments/20261204_161623.jpg)
+![[20261204_161623.jpg\|20261204_161623.jpg]]
 
 # Notes de conversation — Révisions & Sujets blancs Droit du travail (TD 1 à 3)
 

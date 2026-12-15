@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sujet-cc-comptabilite-generale-14-nov-2025-mme-le-garrec/","tags":["compta","AES/S3","sujet","CC"],"ctime":"2026-12-03T21:27:28.408+01:00","mtime":"2026-12-03T21:27:28.408+01:00","dg-note-properties":{"date created":"2026-12-03, 21 28","date modified":"2026-12-03, 21 28","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Compta]]","form":"[[References/Sujet]]","part":null,"tags":["compta","AES/S3","sujet","CC"]}}
+{"dg-publish":true,"permalink":"/sujet-cc-comptabilite-generale-14-nov-2025-mme-le-garrec/","tags":["compta","AES/S3","sujet","CC"],"ctime":"2026-12-03T21:27:28.408+01:00","mtime":"2026-12-15T16:26:21.376+01:00","dg-note-properties":{"date created":"2026-12-03, 21 28","date modified":"2026-12-03, 21 28","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Comptabilité générale]]","form":"[[References/Sujet]]","part":null,"tags":["compta","AES/S3","sujet","CC"]}}
 ---
 
 

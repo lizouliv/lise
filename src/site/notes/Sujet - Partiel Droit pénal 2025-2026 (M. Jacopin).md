@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sujet-partiel-droit-penal-2025-2026-m-jacopin/","tags":["pénal","AES/S3","sujet","partiel"],"ctime":"2026-12-03T21:29:09.234+01:00","mtime":"2026-12-03T21:29:09.235+01:00","dg-note-properties":{"date created":"2026-12-03, 21 30","date modified":"2026-12-03, 21 30","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Sujet]]","part":null,"tags":["pénal","AES/S3","sujet","partiel"]}}
+{"dg-publish":true,"permalink":"/sujet-partiel-droit-penal-2025-2026-m-jacopin/","tags":["pénal","AES/S3","sujet","partiel"],"ctime":"2026-12-03T21:29:09.234+01:00","mtime":"2026-12-15T12:55:42.603+01:00","dg-note-properties":{"date created":"2026-12-03, 21 30","date modified":"2026-12-15, 12 51","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Pénal]]","form":"[[References/Sujet]]","part":null,"tags":["pénal","AES/S3","sujet","partiel"]}}
 ---
 
 
@@ -8,7 +8,7 @@
 > [!info] Informations d'épreuve
 > - **Matière :** LAE314 — Droit pénal (sans TD) — L2 AES (Semestre 3)
 > - **Enseignant :** M. Sylvain Jacopin · **Date figurant sur l'en-tête :** 08/01/2025 *(session 1 2025-2026)* · **Durée :** 1h00 · **Documents autorisés :** Aucun
-> - **Cours associés :** [[PLAN DE COURS - Droit pénal\|PLAN DE COURS - Droit pénal]] · [[Droit pénal - méthodo\|Droit pénal - méthodo]] · [[Introduction - Droit pénal\|Introduction - Droit pénal]] · [[Chapitre 2 - L'application de la loi pénale dans le temps et dans l'espace\|Chapitre 2 - L'application de la loi pénale dans le temps et dans l'espace]] · [[Chapitre 4 - Les acteurs de l'infraction\|Chapitre 4 - Les acteurs de l'infraction]]
+> - **Cours associés :** [[PLAN DE COURS - Droit pénal\|PLAN DE COURS - Droit pénal]] · [[Droit pénal - méthodo\|Droit pénal - méthodo]] · [[Sujet - Prépa examen Droit pénal (M. Jacopin)\|Sujet - Prépa examen Droit pénal (M. Jacopin)]] · [[Introduction - Droit pénal\|Introduction - Droit pénal]] · [[Chapitre 2 - L'application de la loi pénale dans le temps et dans l'espace\|Chapitre 2 - L'application de la loi pénale dans le temps et dans l'espace]] · [[Chapitre 4 - Les acteurs de l'infraction\|Chapitre 4 - Les acteurs de l'infraction]]
 
 ![droit penal.jpg](/img/user/Attachments/droit%20penal.jpg)
 

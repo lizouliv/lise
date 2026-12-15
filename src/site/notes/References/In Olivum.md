@@ -9,13 +9,27 @@
 ```base
 views:
   - type: cards
-    name: View
+    name: S3
     filters:
       and:
         - semester == link("S3")
         - sector == link("In Olivum")
     sort:
       - property: file.ctime
+        direction: ASC
+    cardSize: 240
+    imageAspectRatio: 0.55
+    image: note.cover
+  - type: cards
+    name: S4
+    filters:
+      and:
+        - sector == link("In Olivum")
+        - or:
+            - semester == link("S4")
+            - file.hasTag("S4")
+    sort:
+      - property: file.name
         direction: ASC
     cardSize: 240
     imageAspectRatio: 0.55

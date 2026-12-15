@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/entrainement-compta-ecritures-bilan-et-compte-de-resultat/","ctime":"2026-11-23T18:22:23.427+01:00","mtime":"2026-11-25T16:11:16.733+01:00","dg-note-properties":{"date created":"2026-11-23, 18 22","date modified":"2026-11-25, 16 11","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Compta]]","form":"[[References/TD]]","part":null}}
+{"dg-publish":true,"permalink":"/entrainement-compta-ecritures-bilan-et-compte-de-resultat/","ctime":"2026-11-23T18:22:23.427+01:00","mtime":"2026-12-15T16:26:21.351+01:00","dg-note-properties":{"date created":"2026-11-23, 18 22","date modified":"2026-11-25, 16 11","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Comptabilité générale]]","form":"[[References/TD]]","part":null}}
 ---
 
 

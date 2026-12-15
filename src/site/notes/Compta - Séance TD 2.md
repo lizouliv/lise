@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/compta-seance-td-2/","ctime":"2026-11-11T21:13:22.539+01:00","mtime":"2026-11-11T22:13:52.803+01:00","dg-note-properties":{"date created":"2026-11-11, 21 13","date modified":"2026-11-11, 22 13","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Compta]]","form":"[[References/TD]]","part":"[[References/2]]"}}
+{"dg-publish":true,"permalink":"/compta-seance-td-2/","ctime":"2026-11-11T21:13:22.539+01:00","mtime":"2026-12-15T16:26:21.339+01:00","dg-note-properties":{"date created":"2026-11-11, 21 13","date modified":"2026-11-11, 22 13","sector":"[[References/AES]]","semester":"[[References/S3]]","class":"[[References/Comptabilité générale]]","form":"[[References/TD]]","part":"[[References/2]]"}}
 ---
 
 
